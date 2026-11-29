@@ -1,19 +1,19 @@
 # Laxman OS Snapshot
 
-Generated: 2026-11-28T18:22:26.268458+00:00
+Generated: 2026-11-29T18:49:48.129790+00:00
 
 ## Modules
 - **money**: healthy (4)
 - **youtube**: healthy (6)
 - **github**: healthy (2)
-- **problems**: warning (2)
+- **problems**: warning (3)
 - **seo**: healthy (0)
 - **website**: healthy (0)
 - **analytics**: waiting (0)
 - **business**: healthy (3)
 
 ## Command
-1. **HIGH** Review problems findings and select a human-approved next step — evidence: 2
+1. **HIGH** Review problems findings and select a human-approved next step — evidence: 3
 2. **HIGH** Review money findings and select a human-approved next step — evidence: 4
 3. **HIGH** Review youtube findings and select a human-approved next step — evidence: 6
 4. **MEDIUM** Review seo findings and select a human-approved next step — evidence: 0
