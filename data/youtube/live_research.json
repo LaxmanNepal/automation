@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T21:34:14.083260+00:00",
+  "generated_at": "2026-12-02T05:59:17.594709+00:00",
   "source": "Google News RSS; optional YouTube Data API",
   "count": 6,
   "topics": [
@@ -77,11 +77,11 @@
         "ok": true,
         "result_count": 10,
         "recent_titles": [
-          "15 AI Tools That Are Actually Saving Businesses Time - Entrepreneur",
           "5 Free AI Tools That Might Actually Save You Time In 2026 - SlashGear",
+          "15 AI Tools That Are Actually Saving Businesses Time - Entrepreneur",
           "I tried 70+ best AI tools in 2026 - TechRadar",
-          "We Tested the 10 Best AI Productivity Tools in 2026 - Memeburn",
-          "I tried to save $1,200 by vibe coding for free – and quickly regretted it - ZDNET"
+          "Which AI tools are actually worth paying for? I'm keeping these subscriptions in 2026 - here's why - ZDNET",
+          "24 AI Tools for Work to Increase Productivity - Coursera"
         ]
       },
       "youtube_search": {
@@ -103,11 +103,11 @@
         "ok": true,
         "result_count": 10,
         "recent_titles": [
+          "AI in manufacturing: Advancing productivity and automating workflows - Microsoft",
           "7 Social Media Automation Tools That Will Make Your Job Easier - Hootsuite Blog",
-          "These 5 everyday tasks are perfect for automation (with free tools) - MakeUseOf",
-          "6 free tools you can use to automate your Windows PC - XDA",
           "12 AI Project Management Tools to Enhance Project Efficiency - Coursera",
-          "7 task automation tools to increase productivity in 2026 - TechTarget"
+          "How to Use ChatGPT to Automate Tasks - Coursera",
+          "10 Best AI Tools for Excel in 2026 (Free & Paid, Tested) - Jaro Education"
         ]
       },
       "youtube_search": {
@@ -129,11 +129,11 @@
         "ok": true,
         "result_count": 10,
         "recent_titles": [
-          "8 Best ChatGPT Alternatives for Content Creation - Impakter",
-          "Our top Adobe alternative has 30% off photo and video editing apps for Black Friday - TechRadar",
           "I've tested a bunch of PDF editors. These are the best - PCWorld",
+          "Our top Adobe alternative has 30% off photo and video editing apps for Black Friday - TechRadar",
           "10 Best SendGrid Alternatives for Its Email Template Builder - Designmodo",
-          "15 Best Email Marketing Platforms 2026: Free & Paid - Brevo"
+          "15 Best Email Marketing Platforms 2026: Free & Paid - Brevo",
+          "The 6 best InDesign alternatives - Creative Bloq"
         ]
       },
       "youtube_search": {
