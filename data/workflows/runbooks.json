@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-11-30T23:35:28.538229+00:00",
+  "generated_at": "2026-12-02T08:10:49.811104+00:00",
   "status": "warning",
   "runbooks": [
     {
@@ -18,7 +18,7 @@
         "Review the proposed change before editing code.",
         "Run the relevant validation workflow after the change."
       ],
-      "evidence_url": "https://github.com/LaxmanNepal/automation/actions/runs/46178802514",
+      "evidence_url": "https://github.com/LaxmanNepal/automation/actions/runs/46300949603",
       "root_cause_status": "unverified",
       "human_validation_required": true
     }
