@@ -1,6 +1,6 @@
 # Failure Intelligence
 
-Generated: 2026-11-30T23:10:34.471836+00:00
+Generated: 2026-12-02T07:37:26.888826+00:00
 
 Status: **warning**
 
@@ -10,7 +10,7 @@ Repeated failures are grouped by workflow, failed stage, and conclusion. Root ca
 - Conclusion: `failure`
 - Failed stage: `ledger`
 - Occurrences in latest telemetry: **1**
-- Evidence: https://github.com/LaxmanNepal/automation/actions/runs/46178802514
+- Evidence: https://github.com/LaxmanNepal/automation/actions/runs/46300949603
 - Root cause: **unverified**
 - Next action: Inspect the linked run and failed job logs, confirm the failing stage, then make a targeted fix.
 
