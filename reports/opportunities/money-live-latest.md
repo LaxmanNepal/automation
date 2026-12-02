@@ -1,4 +1,4 @@
-# Laxman OS — Money Live Research (2026-11-30)
+# Laxman OS — Money Live Research (2026-12-02)
 
 | Signal | Problem | Asset | Monetization |
 |---:|---|---|---|
