@@ -1,4 +1,4 @@
-# Laxman OS — Live YouTube Research (2026-12-02)
+# Laxman OS — Live YouTube Research (2026-12-03)
 
 | Channel | Topic | Freshness signal | News results | API mode |
 |---|---|---:|---:|---|
