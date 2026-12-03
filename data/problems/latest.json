@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T07:08:15.127469+00:00",
+  "generated_at": "2026-12-03T11:53:50.241382+00:00",
   "repositories": [
     "LaxmanNepal/automation",
     "LaxmanNepal/laxmannepal"
@@ -10,7 +10,7 @@
       "repository": "LaxmanNepal/automation",
       "kind": "stale_issue",
       "title": "Stale issue: #9 Workflow failing: pages build and deployment",
-      "detail": "Unchanged for about 56 days: https://github.com/LaxmanNepal/automation/issues/9",
+      "detail": "Unchanged for about 57 days: https://github.com/LaxmanNepal/automation/issues/9",
       "priority": 55,
       "fingerprint": "issue:9"
     },
@@ -18,7 +18,7 @@
       "repository": "LaxmanNepal/automation",
       "kind": "stale_issue",
       "title": "Stale issue: #10 Workflow failing: pages build and deployment",
-      "detail": "Unchanged for about 54 days: https://github.com/LaxmanNepal/automation/issues/10",
+      "detail": "Unchanged for about 55 days: https://github.com/LaxmanNepal/automation/issues/10",
       "priority": 55,
       "fingerprint": "issue:10"
     },
@@ -26,7 +26,7 @@
       "repository": "LaxmanNepal/automation",
       "kind": "stale_issue",
       "title": "Stale issue: #11 Workflow failing: Laxman OS - GitHub Health",
-      "detail": "Unchanged for about 32 days: https://github.com/LaxmanNepal/automation/issues/11",
+      "detail": "Unchanged for about 33 days: https://github.com/LaxmanNepal/automation/issues/11",
       "priority": 55,
       "fingerprint": "issue:11"
     }
