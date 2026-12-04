@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T10:28:41.127294+00:00",
+  "generated_at": "2026-12-04T17:13:23.463979+00:00",
   "source": "Google News RSS; optional YouTube Data API",
   "count": 6,
   "topics": [
@@ -103,11 +103,11 @@
         "ok": true,
         "result_count": 10,
         "recent_titles": [
-          "AI in manufacturing: Advancing productivity and automating workflows - Microsoft",
           "7 Social Media Automation Tools That Will Make Your Job Easier - Hootsuite Blog",
-          "These 5 everyday tasks are perfect for automation (with free tools) - MakeUseOf",
           "How to Use ChatGPT to Automate Tasks - Coursera",
-          "6 free tools you can use to automate your Windows PC - XDA"
+          "6 free tools you can use to automate your Windows PC - XDA",
+          "7 task automation tools to increase productivity in 2026 - TechTarget",
+          "What Is AI-Powered Business Automation? - U.S. Chamber of Commerce"
         ]
       },
       "youtube_search": {
@@ -129,11 +129,11 @@
         "ok": true,
         "result_count": 10,
         "recent_titles": [
-          "Our top Adobe alternative has 30% off photo and video editing apps for Black Friday - TechRadar",
-          "Best AI Image Generators of 2026: These Are the Ones Actually Worth Your Time and Money - CNET",
           "10 Best SendGrid Alternatives for Its Email Template Builder - Designmodo",
           "The Best Video Editing Software We've Tested for 2026 - PCMag",
-          "Best Free Music Production Software (2026): Top 9 Picks - Bedroom Producers Blog"
+          "Best free video editing software of 2026: Fully tested and free to use on PC and Mac - TechRadar",
+          "The 6 best InDesign alternatives - Creative Bloq",
+          "7 best Modash alternatives for influencer and creator management - Sprout Social"
         ]
       },
       "youtube_search": {
