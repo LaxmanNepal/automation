@@ -1,115 +1,115 @@
 # Validation Evidence
 
-Generated: 2026-12-03T12:52:08.204254+00:00
+Generated: 2026-12-04T19:26:22.928603+00:00
 
 Validation is evidence-based and does not execute or modify workflows.
 
 ## Money research
 - State: **validated**
 - Latest conclusion: `success`
-- Run: https://github.com/LaxmanNepal/automation/actions/runs/46804521692
+- Run: https://github.com/LaxmanNepal/automation/actions/runs/47065884188
 - Basis: latest recorded workflow conclusion
 
 ## Revenue assets
 - State: **validated**
 - Latest conclusion: `success`
-- Run: https://github.com/LaxmanNepal/automation/actions/runs/46812918573
+- Run: https://github.com/LaxmanNepal/automation/actions/runs/47074863512
 - Basis: latest recorded workflow conclusion
 
 ## Build issue specs
 - State: **validated**
 - Latest conclusion: `success`
-- Run: https://github.com/LaxmanNepal/automation/actions/runs/46814045230
+- Run: https://github.com/LaxmanNepal/automation/actions/runs/47076233451
 - Basis: latest recorded workflow conclusion
 
 ## YouTube opportunities
 - State: **validated**
 - Latest conclusion: `success`
-- Run: https://github.com/LaxmanNepal/automation/actions/runs/46816154119
+- Run: https://github.com/LaxmanNepal/automation/actions/runs/47078914347
 - Basis: latest recorded workflow conclusion
 
 ## YouTube live research
 - State: **validated**
 - Latest conclusion: `success`
-- Run: https://github.com/LaxmanNepal/automation/actions/runs/46821126520
+- Run: https://github.com/LaxmanNepal/automation/actions/runs/47086403162
 - Basis: latest recorded workflow conclusion
 
 ## GitHub health
 - State: **validated**
 - Latest conclusion: `success`
-- Run: https://github.com/LaxmanNepal/automation/actions/runs/46823570076
+- Run: https://github.com/LaxmanNepal/automation/actions/runs/47089822643
 - Basis: latest recorded workflow conclusion
 
 ## Problem detector
 - State: **validated**
 - Latest conclusion: `success`
-- Run: https://github.com/LaxmanNepal/automation/actions/runs/46830171104
+- Run: https://github.com/LaxmanNepal/automation/actions/runs/47100271890
 - Basis: latest recorded workflow conclusion
 
 ## Action queue
 - State: **validated**
 - Latest conclusion: `success`
-- Run: https://github.com/LaxmanNepal/automation/actions/runs/46832833375
+- Run: https://github.com/LaxmanNepal/automation/actions/runs/47103385709
 - Basis: latest recorded workflow conclusion
 
 ## Unified intelligence
 - State: **validated**
 - Latest conclusion: `success`
-- Run: https://github.com/LaxmanNepal/automation/actions/runs/46838887907
+- Run: https://github.com/LaxmanNepal/automation/actions/runs/47109194706
 - Basis: latest recorded workflow conclusion
 
 ## Failure intelligence
 - State: **validated**
 - Latest conclusion: `success`
-- Run: https://github.com/LaxmanNepal/automation/actions/runs/46834162202
+- Run: https://github.com/LaxmanNepal/automation/actions/runs/47104754621
 - Basis: latest recorded workflow conclusion
 
 ## Remediation queue
 - State: **validated**
 - Latest conclusion: `success`
-- Run: https://github.com/LaxmanNepal/automation/actions/runs/46836580397
+- Run: https://github.com/LaxmanNepal/automation/actions/runs/47106607543
 - Basis: latest recorded workflow conclusion
 
 ## Remediation runbooks
 - State: **validated**
 - Latest conclusion: `success`
-- Run: https://github.com/LaxmanNepal/automation/actions/runs/46838928462
+- Run: https://github.com/LaxmanNepal/automation/actions/runs/47109286160
 - Basis: latest recorded workflow conclusion
 
 ## Change verification
 - State: **validated**
 - Latest conclusion: `success`
-- Run: https://github.com/LaxmanNepal/automation/actions/runs/46539985927
+- Run: https://github.com/LaxmanNepal/automation/actions/runs/46840537629
 - Basis: latest recorded workflow conclusion
 
 ## Verification history
 - State: **validated**
 - Latest conclusion: `success`
-- Run: https://github.com/LaxmanNepal/automation/actions/runs/46541748524
+- Run: https://github.com/LaxmanNepal/automation/actions/runs/46845811933
 - Basis: latest recorded workflow conclusion
 
 ## Resolution ledger
 - State: **needs-validation**
 - Latest conclusion: `failure`
-- Run: https://github.com/LaxmanNepal/automation/actions/runs/46542938716
+- Run: https://github.com/LaxmanNepal/automation/actions/runs/46848299342
 - Basis: latest recorded workflow conclusion
 
 ## Resolution SLA
 - State: **validated**
 - Latest conclusion: `success`
-- Run: https://github.com/LaxmanNepal/automation/actions/runs/46544669493
+- Run: https://github.com/LaxmanNepal/automation/actions/runs/46851265492
 - Basis: latest recorded workflow conclusion
 
 ## Resolution bottlenecks
 - State: **validated**
 - Latest conclusion: `success`
-- Run: https://github.com/LaxmanNepal/automation/actions/runs/46554077120
+- Run: https://github.com/LaxmanNepal/automation/actions/runs/46861514323
 - Basis: latest recorded workflow conclusion
 
 ## Resolution trends
 - State: **validated**
 - Latest conclusion: `success`
-- Run: https://github.com/LaxmanNepal/automation/actions/runs/46556915906
+- Run: https://github.com/LaxmanNepal/automation/actions/runs/46864553326
 - Basis: latest recorded workflow conclusion
 
 ## Safety
