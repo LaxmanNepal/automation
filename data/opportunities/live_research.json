@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T08:22:18.891397+00:00",
+  "generated_at": "2026-12-04T15:26:43.089267+00:00",
   "count": 4,
   "opportunities": [
     {
@@ -28,11 +28,11 @@
           "ok": true,
           "result_count": 10,
           "titles": [
-            "AI Offers Nepal a Chance to Narrow Opportunity Gaps, Panelists Say at NYC Event - NepYork",
             "AI images falsely shared as devastation in Nepal after deadly flood - AFP Fact Check",
             "What AI coding tools mean for entry-level IT jobs in Nepal - The Farsight Nepal",
             "Artificial Intelligence in Nepal’s Education System: Policy Directions and Implementation Challenges - Springer Nature Link",
-            "AI in Global Health: How GEM25 Catalyzed Scalable Solutions in Ethiopia and Nepal - Harvard Kennedy School"
+            "AI in Global Health: How GEM25 Catalyzed Scalable Solutions in Ethiopia and Nepal - Harvard Kennedy School",
+            "Nepal disaster: Fake and AI images flood social media as deaths mount - Truth or Fake - France 24"
           ]
         },
         {
@@ -41,10 +41,10 @@
           "result_count": 10,
           "titles": [
             "Chirag Goyal appointed director of Excel Development Bank - The Himalayan Times",
-            "Italy excel with a powerful start | Powerplay Highlights | T20WC 2026 - ICC",
+            "Nepal, Sri Lanka discuss tourism cooperation at WTM London - The Tourism Times",
+            "It’s a Messi situation in Nepal - Nepali Times",
             "Nepali Students Excel at 'Global Abacus and Vedic Maths 2026' Championship in Kuala Lumpur - Ratopati",
-            "T20 World Cup 2026 schedule - full match list - Olympics",
-            "Summer research fellows excel across disciplines - SUNY Cortland"
+            "FM Wagle pledges govt support to Nepal-made e-scooter - The Rising Nepal"
           ]
         }
       ],
@@ -57,7 +57,7 @@
       "asset": "Free creator utility or workflow template",
       "monetization": "AdSense, affiliate, digital products",
       "queries": "[\"YouTube creator tools\", \"YouTube automation tools\", \"free creator tools\"]",
-      "freshness_signal": 30,
+      "freshness_signal": 20,
       "signals": [
         {
           "query": "YouTube creator tools",
@@ -66,31 +66,25 @@
           "titles": [
             "YouTube unveils AI creator tools, shopping features at annual event - Reuters",
             "New tools to power your creation journey from start to finish - blog.youtube",
-            "YouTube Lets Creators Run Multiple Ask Studio Tasks at Once - WeRSM",
-            "YouTube invests in AI agents, live ‘gamification,’ and editing tools to keep creators close - Digiday",
-            "YouTube is building AI creator tools that do almost everything for them - The Verge"
+            "YouTube starts rolling out AI powered insights tool for advertisers and agencies - Storyboard18",
+            "YouTube is building AI creator tools that do almost everything for them - The Verge",
+            "YouTube launches AI creator tools, expands shopping to 35 countries - Quartz"
           ]
         },
         {
           "query": "YouTube automation tools",
-          "ok": true,
-          "result_count": 10,
-          "titles": [
-            "Best AI Tools for YouTube Faceless Channel Automation in 2026 - TMCnet",
-            "The Secret to $50K/Month with Faceless YouTube AI Driven Channels - Fello AI",
-            "YouTube Automation with AI - Metricool",
-            "How To Avoid Demonetization with AI Automation - YouTube",
-            "How I Built a CLI Tool to Bulk Upload YouTube Videos With One Command - HackerNoon"
-          ]
+          "ok": false,
+          "result_count": 0,
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "query": "free creator tools",
           "ok": true,
           "result_count": 10,
           "titles": [
+            "Content Creation Tools: 20+ Free and Paid Picks (2026) - Shopify",
             "I've tested a bunch of PDF editors. These are the best - PCWorld",
             "Best Free AI Image Generator 2026: 10 Tools Tested - Fello AI",
-            "Our top Adobe alternative has 30% off photo and video editing apps for Black Friday - TechRadar",
             "Best AI Image Generators of 2026: These Are the Ones Actually Worth Your Time and Money - CNET",
             "Top AI Content Creation Tools & Platforms 2026 (Free & Paid) - DemandSage"
           ]
@@ -112,11 +106,11 @@
           "ok": true,
           "result_count": 10,
           "titles": [
-            "Salesforce and AWS Unveil New AI Tools to Streamline Workflows and Boost Productivity - Small Business Trends",
-            "Meta Expands Muse To Small Businesses — AI Agent Can Connect With Payments, Commerce And Productivity Tools - Yahoo Finance",
-            "10 Collaboration Tools for Small Business Teams - U.S. Chamber of Commerce",
+            "Top 32 Small Business Tools To Try Today - Salesforce",
+            "10 Essential Tools for Small Business Productivity - Small Business Trends",
             "Future of AI for Small Businesses - Microsoft",
-            "Small Businesses Cut Costs with Google Workspace AI Tools - The Tech Buzz"
+            "Google announces new Gemini AI productivity tools for business owners - Deccan Herald",
+            "Best productivity apps in Windows to go from idea to done faster - Microsoft"
           ]
         },
         {
@@ -125,10 +119,10 @@
           "result_count": 10,
           "titles": [
             "Freelancing and AI: How to leverage tools without compromising ethics — or creativity - Association of Health Care Journalists",
-            "7 Tools for Freelancers: Top Options for 2026 - Israel National News",
             "11 best AI tools for freelancers to work smarter in 2026 - Hostinger",
-            "7 tools and tips for getting — and staying — organized as a freelancer - Association of Health Care Journalists",
-            "Best AI Tools to Make Money in 2026: ChatGPT, Claude, AI Agents and Automation - finchannel"
+            "Best AI Tools to Make Money in 2026: ChatGPT, Claude, AI Agents and Automation - finchannel",
+            "Upwork integrates AI tools with freelance marke... - Pluang",
+            "7 tools and tips for getting — and staying — organized as a freelancer - Association of Health Care Journalists"
           ]
         },
         {
@@ -136,11 +130,11 @@
           "ok": true,
           "result_count": 10,
           "titles": [
-            "6 Business Plan Templates to Help You Plan for Startup Success - U.S. Chamber of Commerce",
             "Business Plan Template: Free Guide and Tips (2026) - Shopify",
             "Build infographic and report templates in ArcGIS Business Analyst Pro - Esri",
-            "Free Business Budget Templates - LendingTree",
-            "Make your own business templates in Google Docs - Computerworld"
+            "6 reminder email templates for small business waiting up to a month to get paid - Lake Chelan Mirror",
+            "Best n8n templates for productivity, small businesses and IT - Hostinger",
+            "Free Business Budget Templates - LendingTree"
           ]
         }
       ],
@@ -160,11 +154,11 @@
           "ok": true,
           "result_count": 10,
           "titles": [
-            "Free open-source office suites have caught up so much that I uninstalled Microsoft 365 and haven't missed it - XDA",
             "Stop paying for Microsoft Office when these free alternatives exist - How-To Geek",
+            "Free open-source office suites have caught up so much that I uninstalled Microsoft 365 and haven't missed it - XDA",
             "Patchy Is a Free, Open-Source Photoshop Alternative With 98.7% PSD Rendering Accuracy, Outperforming GIMP, Krita, and Photopea in Developer Tests - Wccftech",
             "7 Adobe Illustrator Alternatives I Tried and Loved (and Why) - G2 Learn Hub",
-            "I've tested a bunch of PDF editors. These are the best - PCWorld"
+            "Best Open-Source Antivirus Software: Top 10 Free Tools (2027) - GBHackers News"
           ]
         },
         {
@@ -184,11 +178,11 @@
           "ok": true,
           "result_count": 10,
           "titles": [
-            "Best Payroll Software And Services For Small Business (2026) - Forbes",
-            "Transperineal Cognitive Versus Software-Assisted MRI-Ultrasound Fusion-Targeted Prostate Biopsy for Clinically Significant Prostate Cancer Detection: A Systematic Review and Meta-Analysis - Cureus",
             "Tax Software Comparison 2027 - Ramsey Solutions",
-            "Best lead capture tools for websites, ads and events - ContentGrip",
-            "The 7 Best Payroll Software Providers for Small Businesses in 2026 - ADP"
+            "Docusign vs Progress ShareFile - 2026 Comparison - Software Advice",
+            "10 Best CRM Software Of 2026 - Forbes",
+            "Opcon Automation: Pros, cons, features & 4 alternatives - AIMultiple",
+            "Malwarebytes Premium Security Review: Real-Time Protection Done Right - PCMag"
           ]
         }
       ],
