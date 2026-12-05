@@ -2,12 +2,12 @@
 
 Deterministic review checklists generated from remediation evidence.
 
-Generated: 2026-12-04T19:22:42.705036+00:00
+Generated: 2026-12-05T18:52:29.350942+00:00
 
 ## 1. Resolution ledger
 - Stage: ledger
 - Priority: normal
-- Evidence: https://github.com/LaxmanNepal/automation/actions/runs/46848299342
+- Evidence: https://github.com/LaxmanNepal/automation/actions/runs/47117505699
 - Root cause: **unverified**
 - Checklist:
   1. Open the linked workflow run.
