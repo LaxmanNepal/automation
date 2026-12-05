@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T16:18:08.844197+00:00",
+  "generated_at": "2026-12-05T16:29:42.903495+00:00",
   "count": 4,
   "assets": [
     {
@@ -45,7 +45,7 @@
       "problem": "Creators need lightweight free tools for YouTube workflow",
       "audience": "YouTube creators",
       "monetization": "AdSense, affiliate, digital products",
-      "research_signal": 20,
+      "research_signal": 30,
       "build_effort": "small MVP",
       "suggested_stack": "Existing LaxmanNepal web stack; no paid API required for MVP",
       "mvp": [
