@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T17:22:39.774589+00:00",
+  "generated_at": "2026-12-06T17:21:00.805727+00:00",
   "source": "Google News RSS; optional YouTube Data API",
   "count": 6,
   "topics": [
@@ -14,9 +14,9 @@
       "freshness": "verify-current",
       "freshness_signal": 0,
       "google_news": {
-        "ok": true,
+        "ok": false,
         "result_count": 0,
-        "recent_titles": []
+        "error": "HTTP Error 429: Too Many Requests"
       },
       "youtube_search": {
         "enabled": false
@@ -98,17 +98,11 @@
       "format": "screen tutorial",
       "monetization": "software/tools audience",
       "freshness": "evergreen",
-      "freshness_signal": 10,
+      "freshness_signal": 0,
       "google_news": {
-        "ok": true,
-        "result_count": 10,
-        "recent_titles": [
-          "AI in manufacturing: Advancing productivity and automating workflows - Microsoft",
-          "7 Social Media Automation Tools That Will Make Your Job Easier - Hootsuite Blog",
-          "These 5 everyday tasks are perfect for automation (with free tools) - MakeUseOf",
-          "6 free tools you can use to automate your Windows PC - XDA",
-          "How to Use ChatGPT to Automate Tasks - Coursera"
-        ]
+        "ok": false,
+        "result_count": 0,
+        "error": "HTTP Error 429: Too Many Requests"
       },
       "youtube_search": {
         "enabled": false
@@ -130,9 +124,9 @@
         "result_count": 10,
         "recent_titles": [
           "I've tested a bunch of PDF editors. These are the best - PCWorld",
-          "Our top Adobe alternative has 30% off photo and video editing apps for Black Friday - TechRadar",
-          "5 ChatGPT Alternatives to Know in 2027 (+ More to Consider) - Coursera",
           "10 Best SendGrid Alternatives for Its Email Template Builder - Designmodo",
+          "5 ChatGPT Alternatives to Know in 2027 (+ More to Consider) - Coursera",
+          "Best free video editing software of 2026: Fully tested and free to use on PC and Mac - TechRadar",
           "The 6 best InDesign alternatives - Creative Bloq"
         ]
       },
