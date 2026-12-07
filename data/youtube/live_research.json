@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T17:21:00.805727+00:00",
+  "generated_at": "2026-12-07T22:01:23.042809+00:00",
   "source": "Google News RSS; optional YouTube Data API",
   "count": 6,
   "topics": [
@@ -14,9 +14,9 @@
       "freshness": "verify-current",
       "freshness_signal": 0,
       "google_news": {
-        "ok": false,
+        "ok": true,
         "result_count": 0,
-        "error": "HTTP Error 429: Too Many Requests"
+        "recent_titles": []
       },
       "youtube_search": {
         "enabled": false
@@ -77,11 +77,11 @@
         "ok": true,
         "result_count": 10,
         "recent_titles": [
-          "AI for Teachers: Best Tools and Free Access Until 2028 - Fello AI",
           "15 AI Tools That Are Actually Saving Businesses Time - Entrepreneur",
-          "The best AI tools for social media content creation in 2026 - Hootsuite Blog",
-          "We Tested the 10 Best AI Productivity Tools in 2026 - Memeburn",
-          "AI Deals 2026: Every Way to Save on AI Tools That Works - Fello AI"
+          "5 Free AI Tools That Might Actually Save You Time In 2026 - SlashGear",
+          "AI for Teachers: Best Tools and Free Access Until 2028 - Fello AI",
+          "I tried 70+ best AI tools in 2026 - TechRadar",
+          "We Tested the 10 Best AI Productivity Tools in 2026 - Memeburn"
         ]
       },
       "youtube_search": {
@@ -98,11 +98,17 @@
       "format": "screen tutorial",
       "monetization": "software/tools audience",
       "freshness": "evergreen",
-      "freshness_signal": 0,
+      "freshness_signal": 10,
       "google_news": {
-        "ok": false,
-        "result_count": 0,
-        "error": "HTTP Error 429: Too Many Requests"
+        "ok": true,
+        "result_count": 10,
+        "recent_titles": [
+          "AI in manufacturing: Advancing productivity and automating workflows - Microsoft",
+          "7 Social Media Automation Tools That Will Make Your Job Easier - Hootsuite Blog",
+          "These 5 everyday tasks are perfect for automation (with free tools) - MakeUseOf",
+          "6 free tools you can use to automate your Windows PC - XDA",
+          "How to Use ChatGPT to Automate Tasks - Coursera"
+        ]
       },
       "youtube_search": {
         "enabled": false
@@ -125,8 +131,8 @@
         "recent_titles": [
           "I've tested a bunch of PDF editors. These are the best - PCWorld",
           "10 Best SendGrid Alternatives for Its Email Template Builder - Designmodo",
-          "5 ChatGPT Alternatives to Know in 2027 (+ More to Consider) - Coursera",
           "Best free video editing software of 2026: Fully tested and free to use on PC and Mac - TechRadar",
+          "5 ChatGPT Alternatives to Know in 2027 (+ More to Consider) - Coursera",
           "The 6 best InDesign alternatives - Creative Bloq"
         ]
       },
