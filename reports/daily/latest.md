@@ -1,4 +1,4 @@
-# Laxman OS — Daily Command (2026-12-08)
+# Laxman OS — Daily Command (2026-12-09)
 
 ## Today's focus
 1. Find one revenue opportunity.
