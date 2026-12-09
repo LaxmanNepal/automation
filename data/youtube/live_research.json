@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T20:42:11.096421+00:00",
+  "generated_at": "2026-12-09T23:36:03.443081+00:00",
   "source": "Google News RSS; optional YouTube Data API",
   "count": 6,
   "topics": [
@@ -104,10 +104,10 @@
         "result_count": 10,
         "recent_titles": [
           "AI in manufacturing: Advancing productivity and automating workflows - Microsoft",
-          "Ecommerce Automation Tools: 10 Top Options (2026) - Shopify",
+          "Business Automation: Types and Applications for 2026 - Shopify",
+          "15 AI Tools That Are Actually Saving Businesses Time - Entrepreneur",
           "7 Social Media Automation Tools That Will Make Your Job Easier - Hootsuite Blog",
-          "These 5 everyday tasks are perfect for automation (with free tools) - MakeUseOf",
-          "How to Use ChatGPT to Automate Tasks - Coursera"
+          "These 5 everyday tasks are perfect for automation (with free tools) - MakeUseOf"
         ]
       },
       "youtube_search": {
@@ -130,8 +130,8 @@
         "result_count": 10,
         "recent_titles": [
           "I've tested a bunch of PDF editors. These are the best - PCWorld",
-          "10 Best SendGrid Alternatives for Its Email Template Builder - Designmodo",
           "Best free video editing software of 2026: Fully tested and free to use on PC and Mac - TechRadar",
+          "10 Best SendGrid Alternatives for Its Email Template Builder - Designmodo",
           "5 ChatGPT Alternatives to Know in 2027 (+ More to Consider) - Coursera",
           "The 6 best InDesign alternatives - Creative Bloq"
         ]
