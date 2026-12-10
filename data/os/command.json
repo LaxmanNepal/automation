@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T23:58:01.919070+00:00",
+  "generated_at": "2026-12-10T01:02:10.820550+00:00",
   "status": "ready",
   "top_actions": [
     {
       "priority": "high",
       "category": "problems",
       "action": "Review problems findings and select a human-approved next step",
-      "evidence": 4
+      "evidence": 5
     },
     {
       "priority": "high",
