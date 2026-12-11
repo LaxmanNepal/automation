@@ -1,4 +1,4 @@
-# Laxman OS — Revenue Asset Specs (2026-12-09)
+# Laxman OS — Revenue Asset Specs (2026-12-11)
 
 | Asset | Source | Audience | Monetization | Signal |
 |---|---|---|---|---:|
