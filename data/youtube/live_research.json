@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T23:36:03.443081+00:00",
+  "generated_at": "2026-12-11T01:47:22.558923+00:00",
   "source": "Google News RSS; optional YouTube Data API",
   "count": 6,
   "topics": [
@@ -14,9 +14,9 @@
       "freshness": "verify-current",
       "freshness_signal": 0,
       "google_news": {
-        "ok": true,
+        "ok": false,
         "result_count": 0,
-        "recent_titles": []
+        "error": "HTTP Error 429: Too Many Requests"
       },
       "youtube_search": {
         "enabled": false
@@ -77,11 +77,11 @@
         "ok": true,
         "result_count": 10,
         "recent_titles": [
+          "6 Best AI Investing Apps in the UK for 2026 - MoneyMagpie",
           "15 AI Tools That Are Actually Saving Businesses Time - Entrepreneur",
           "5 Free AI Tools That Might Actually Save You Time In 2026 - SlashGear",
           "AI for Teachers: Best Tools and Free Access Until 2028 - Fello AI",
-          "The best AI tools for social media content creation in 2026 - Hootsuite Blog",
-          "I tried 70+ best AI tools in 2026 - TechRadar"
+          "The best AI tools for social media content creation in 2026 - Hootsuite Blog"
         ]
       },
       "youtube_search": {
@@ -104,7 +104,7 @@
         "result_count": 10,
         "recent_titles": [
           "AI in manufacturing: Advancing productivity and automating workflows - Microsoft",
-          "Business Automation: Types and Applications for 2026 - Shopify",
+          "Ecommerce Automation Tools: 10 Top Options (2026) - Shopify",
           "15 AI Tools That Are Actually Saving Businesses Time - Entrepreneur",
           "7 Social Media Automation Tools That Will Make Your Job Easier - Hootsuite Blog",
           "These 5 everyday tasks are perfect for automation (with free tools) - MakeUseOf"
@@ -130,8 +130,8 @@
         "result_count": 10,
         "recent_titles": [
           "I've tested a bunch of PDF editors. These are the best - PCWorld",
-          "Best free video editing software of 2026: Fully tested and free to use on PC and Mac - TechRadar",
           "10 Best SendGrid Alternatives for Its Email Template Builder - Designmodo",
+          "Best free video editing software of 2026: Fully tested and free to use on PC and Mac - TechRadar",
           "5 ChatGPT Alternatives to Know in 2027 (+ More to Consider) - Coursera",
           "The 6 best InDesign alternatives - Creative Bloq"
         ]
