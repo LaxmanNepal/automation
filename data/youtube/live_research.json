@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T01:47:22.558923+00:00",
+  "generated_at": "2026-12-12T01:44:54.972649+00:00",
   "source": "Google News RSS; optional YouTube Data API",
   "count": 6,
   "topics": [
@@ -14,9 +14,9 @@
       "freshness": "verify-current",
       "freshness_signal": 0,
       "google_news": {
-        "ok": false,
+        "ok": true,
         "result_count": 0,
-        "error": "HTTP Error 429: Too Many Requests"
+        "recent_titles": []
       },
       "youtube_search": {
         "enabled": false
@@ -103,11 +103,11 @@
         "ok": true,
         "result_count": 10,
         "recent_titles": [
+          "I Ranked the 7 Best Free Workflow Management Software for SMBs - G2 Learn Hub",
           "AI in manufacturing: Advancing productivity and automating workflows - Microsoft",
           "Ecommerce Automation Tools: 10 Top Options (2026) - Shopify",
           "15 AI Tools That Are Actually Saving Businesses Time - Entrepreneur",
-          "7 Social Media Automation Tools That Will Make Your Job Easier - Hootsuite Blog",
-          "These 5 everyday tasks are perfect for automation (with free tools) - MakeUseOf"
+          "7 Social Media Automation Tools That Will Make Your Job Easier - Hootsuite Blog"
         ]
       },
       "youtube_search": {
@@ -129,11 +129,11 @@
         "ok": true,
         "result_count": 10,
         "recent_titles": [
+          "8 Best ChatGPT Alternatives for Content Creation - Impakter",
+          "Our top Adobe alternative has 30% off photo and video editing apps for Black Friday - TechRadar",
           "I've tested a bunch of PDF editors. These are the best - PCWorld",
           "10 Best SendGrid Alternatives for Its Email Template Builder - Designmodo",
-          "Best free video editing software of 2026: Fully tested and free to use on PC and Mac - TechRadar",
-          "5 ChatGPT Alternatives to Know in 2027 (+ More to Consider) - Coursera",
-          "The 6 best InDesign alternatives - Creative Bloq"
+          "5 ChatGPT Alternatives to Know in 2027 (+ More to Consider) - Coursera"
         ]
       },
       "youtube_search": {
