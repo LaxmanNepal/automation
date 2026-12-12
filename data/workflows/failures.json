@@ -1,8 +1,31 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T03:05:54.597123+00:00",
+  "generated_at": "2026-12-12T03:04:14.498130+00:00",
   "status": "warning",
   "failures": [
+    {
+      "fingerprint": "remediation-runbooks.yml::build::failure",
+      "workflow": "remediation-runbooks.yml",
+      "name": "Remediation runbooks",
+      "failed_stage": "build",
+      "conclusion": "failure",
+      "occurrences": 1,
+      "run_ids": [
+        48708066981
+      ],
+      "latest_run_url": "https://github.com/LaxmanNepal/automation/actions/runs/48708066981",
+      "evidence": [
+        {
+          "run_id": 48708066981,
+          "updated_at": "2026-12-11T03:44:51Z",
+          "url": "https://github.com/LaxmanNepal/automation/actions/runs/48708066981",
+          "stage": "build",
+          "conclusion": "failure"
+        }
+      ],
+      "suggested_action": "Inspect the linked run and failed job logs, confirm the failing stage, then make a targeted fix.",
+      "root_cause_status": "unverified"
+    },
     {
       "fingerprint": "resolution-ledger.yml::ledger::failure",
       "workflow": "resolution-ledger.yml",
@@ -11,14 +34,14 @@
       "conclusion": "failure",
       "occurrences": 1,
       "run_ids": [
-        48176841078
+        48449728937
       ],
-      "latest_run_url": "https://github.com/LaxmanNepal/automation/actions/runs/48176841078",
+      "latest_run_url": "https://github.com/LaxmanNepal/automation/actions/runs/48449728937",
       "evidence": [
         {
-          "run_id": 48176841078,
-          "updated_at": "2026-12-08T22:29:12Z",
-          "url": "https://github.com/LaxmanNepal/automation/actions/runs/48176841078",
+          "run_id": 48449728937,
+          "updated_at": "2026-12-10T01:36:08Z",
+          "url": "https://github.com/LaxmanNepal/automation/actions/runs/48449728937",
           "stage": "ledger",
           "conclusion": "failure"
         }
@@ -27,7 +50,7 @@
       "root_cause_status": "unverified"
     }
   ],
-  "failure_count": 1,
+  "failure_count": 2,
   "coverage": "Latest failed/timed-out/cancelled/action-required workflow runs from the workflow monitor.",
   "human_validation_required": true
 }
