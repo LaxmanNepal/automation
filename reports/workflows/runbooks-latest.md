@@ -2,12 +2,12 @@
 
 Deterministic review checklists generated from remediation evidence.
 
-Generated: 2026-12-10T01:02:57.263506+00:00
+Generated: 2026-12-12T03:38:16.045859+00:00
 
-## 1. Resolution ledger
-- Stage: ledger
+## 1. Remediation runbooks
+- Stage: build
 - Priority: normal
-- Evidence: https://github.com/LaxmanNepal/automation/actions/runs/47955330048
+- Evidence: https://github.com/LaxmanNepal/automation/actions/runs/48708066981
 - Root cause: **unverified**
 - Checklist:
   1. Open the linked workflow run.
@@ -17,10 +17,10 @@ Generated: 2026-12-10T01:02:57.263506+00:00
   5. Review the proposed change before editing code.
   6. Run the relevant validation workflow after the change.
 
-## 2. Unified intelligence
-- Stage: intelligence
+## 2. Resolution ledger
+- Stage: ledger
 - Priority: normal
-- Evidence: https://github.com/LaxmanNepal/automation/actions/runs/48171687615
+- Evidence: https://github.com/LaxmanNepal/automation/actions/runs/48449728937
 - Root cause: **unverified**
 - Checklist:
   1. Open the linked workflow run.
