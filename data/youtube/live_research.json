@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T23:58:29.139050+00:00",
+  "generated_at": "2026-12-15T05:27:04.613089+00:00",
   "source": "Google News RSS; optional YouTube Data API",
   "count": 6,
   "topics": [
@@ -77,11 +77,11 @@
         "ok": true,
         "result_count": 10,
         "recent_titles": [
+          "10 AI Tools That Save Hours Weekly - Vocal",
           "Best Free AI Tools for Work, Study, and Creative Projects - Gearbrain",
           "AI Deals 2026: Every Way to Save on AI Tools That Works - Fello AI",
-          "We Tested the 10 Best AI Productivity Tools in 2026 - Memeburn",
           "15 AI Tools That Are Actually Saving Businesses Time - Entrepreneur",
-          "AI for Teachers: Best Tools and Free Access Until 2028 - Fello AI"
+          "5 Free AI Tools That Might Actually Save You Time In 2026 - SlashGear"
         ]
       },
       "youtube_search": {
@@ -104,8 +104,8 @@
         "result_count": 10,
         "recent_titles": [
           "I Ranked the 7 Best Free Workflow Management Software for SMBs - G2 Learn Hub",
-          "Business Automation: Types and Applications for 2026 - Shopify",
           "AI in manufacturing: Advancing productivity and automating workflows - Microsoft",
+          "Business Automation: Types and Applications for 2026 - Shopify",
           "15 AI Tools That Are Actually Saving Businesses Time - Entrepreneur",
           "7 Social Media Automation Tools That Will Make Your Job Easier - Hootsuite Blog"
         ]
