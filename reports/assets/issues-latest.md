@@ -1,4 +1,4 @@
-# Laxman OS — Build Issue Specs (2026-12-15)
+# Laxman OS — Build Issue Specs (2026-12-16)
 
 | Asset ID | Issue | Status |
 |---|---|---|
