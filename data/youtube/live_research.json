@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:02:52.106709+00:00",
+  "generated_at": "2026-12-17T15:15:45.796235+00:00",
   "source": "Google News RSS; optional YouTube Data API",
   "count": 6,
   "topics": [
@@ -77,9 +77,9 @@
         "ok": true,
         "result_count": 10,
         "recent_titles": [
-          "10 AI Tools That Save Hours Weekly - Vocal",
           "Best Free AI Tools for Work, Study, and Creative Projects - Gearbrain",
           "AI Deals 2026: Every Way to Save on AI Tools That Works - Fello AI",
+          "We Tested the 10 Best AI Productivity Tools in 2026 - Memeburn",
           "5 ways I actually use ChatGPT Work in my small business to save time and money - ZDNET",
           "15 AI Tools That Are Actually Saving Businesses Time - Entrepreneur"
         ]
@@ -104,10 +104,10 @@
         "result_count": 10,
         "recent_titles": [
           "18 Business Automation Tools to Save Time and Scale - U.S. Chamber of Commerce",
+          "Business Automation: Types and Applications for 2026 - Shopify",
           "AI in manufacturing: Advancing productivity and automating workflows - Microsoft",
-          "Ecommerce Automation Tools: 10 Top Options (2026) - Shopify",
-          "7 Social Media Automation Tools That Will Make Your Job Easier - Hootsuite Blog",
-          "These 5 everyday tasks are perfect for automation (with free tools) - MakeUseOf"
+          "How to Automate a Process for Maximum Efficiency - Coursera",
+          "7 Social Media Automation Tools That Will Make Your Job Easier - Hootsuite Blog"
         ]
       },
       "youtube_search": {
@@ -129,11 +129,11 @@
         "ok": true,
         "result_count": 10,
         "recent_titles": [
-          "These 5 legendary free, open-source apps are better than their expensive paid alternatives - How-To Geek",
-          "Best free video editing software of 2026: Fully tested and free to use on PC and Mac - TechRadar",
-          "10 Best SendGrid Alternatives for Its Email Template Builder - Designmodo",
-          "The Best Free Klap App Alternatives for YouTube Shorts and TikTok - The Ritz Herald",
-          "Move over Strava – here are five free alternatives to the popular fitness app - BikeRadar"
+          "8 Best ChatGPT Alternatives for Content Creation - Impakter",
+          "Our top Adobe alternative has 30% off photo and video editing apps for Black Friday - TechRadar",
+          "Top Base44 alternatives: Best tools compared and pricing - Hostinger",
+          "5 free and open-source (FOSS) apps that are better than paid alternatives - How-To Geek",
+          "10 Best SendGrid Alternatives for Its Email Template Builder - Designmodo"
         ]
       },
       "youtube_search": {
