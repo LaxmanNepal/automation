@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T19:34:27.446074+00:00",
+  "generated_at": "2026-12-17T15:57:12.288562+00:00",
   "repositories": [
     "LaxmanNepal/automation",
     "LaxmanNepal/laxmannepal"
@@ -42,7 +42,7 @@
       "repository": "LaxmanNepal/automation",
       "kind": "stale_issue",
       "title": "Stale issue: #13 Workflow failing: YouTube Opportunity Engine",
-      "detail": "Unchanged for about 36 days: https://github.com/LaxmanNepal/automation/issues/13",
+      "detail": "Unchanged for about 37 days: https://github.com/LaxmanNepal/automation/issues/13",
       "priority": 55,
       "fingerprint": "issue:13"
     }
