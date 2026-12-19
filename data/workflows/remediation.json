@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T16:12:24.694879+00:00",
+  "generated_at": "2026-12-19T15:27:06.316089+00:00",
   "status": "warning",
   "items": [
     {
@@ -11,7 +11,7 @@
       "occurrences": 1,
       "priority": "normal",
       "status": "needs-review",
-      "evidence_url": "https://github.com/LaxmanNepal/automation/actions/runs/49895841538",
+      "evidence_url": "https://github.com/LaxmanNepal/automation/actions/runs/50111395716",
       "next_action": "Review run/job logs, confirm root cause, then create a targeted fix.",
       "root_cause_status": "unverified",
       "human_validation_required": true
