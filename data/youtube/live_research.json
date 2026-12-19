@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T15:11:15.207662+00:00",
+  "generated_at": "2026-12-19T14:26:29.531328+00:00",
   "source": "Google News RSS; optional YouTube Data API",
   "count": 6,
   "topics": [
@@ -77,11 +77,11 @@
         "ok": true,
         "result_count": 10,
         "recent_titles": [
-          "Best Free AI Tools for Work, Study, and Creative Projects - Gearbrain",
           "AI Deals 2026: Every Way to Save on AI Tools That Works - Fello AI",
-          "5 Free AI Tools That Might Actually Save You Time In 2026 - SlashGear",
+          "5 ways I actually use ChatGPT Work in my small business to save time and money - ZDNET",
           "15 AI Tools That Are Actually Saving Businesses Time - Entrepreneur",
-          "We Tested the 10 Best AI Productivity Tools in 2026 - Memeburn"
+          "We Tested the 10 Best AI Productivity Tools in 2026 - Memeburn",
+          "The best AI tools for social media content creation in 2026 - Hootsuite Blog"
         ]
       },
       "youtube_search": {
@@ -131,9 +131,9 @@
         "recent_titles": [
           "8 Best ChatGPT Alternatives for Content Creation - Impakter",
           "Our top Adobe alternative has 30% off photo and video editing apps for Black Friday - TechRadar",
+          "5 free and open-source (FOSS) apps that are better than paid alternatives - How-To Geek",
           "10 Best SendGrid Alternatives for Its Email Template Builder - Designmodo",
-          "5 ChatGPT Alternatives to Know in 2027 (+ More to Consider) - Coursera",
-          "The best free synth plugins you can download right now - MusicTech"
+          "5 ChatGPT Alternatives to Know in 2027 (+ More to Consider) - Coursera"
         ]
       },
       "youtube_search": {
