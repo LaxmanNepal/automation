@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "generated_at": "2026-12-19T15:36:47.503124+00:00",
+  "generated_at": "2026-12-20T15:51:15.906087+00:00",
   "status": "healthy",
   "workflows": [
     {
@@ -8,22 +8,31 @@
       "workflow": "money-live-research.yml",
       "status": "healthy",
       "latest_run": {
-        "id": 50489461091,
+        "id": 50627924906,
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-19T12:50:10Z",
-        "updated_at": "2026-12-19T12:50:29Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50489461091",
-        "duration_seconds": 19,
+        "created_at": "2026-12-20T12:55:40Z",
+        "updated_at": "2026-12-20T12:56:00Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50627924906",
+        "duration_seconds": 20,
         "failed_stage": null
       },
       "last_successful_run": {
-        "id": 50489461091,
-        "updated_at": "2026-12-19T12:50:29Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50489461091",
-        "duration_seconds": 19
+        "id": 50627924906,
+        "updated_at": "2026-12-20T12:56:00Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50627924906",
+        "duration_seconds": 20
       },
       "recent_runs": [
+        {
+          "id": 50627924906,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-20T12:55:40Z",
+          "updated_at": "2026-12-20T12:56:00Z",
+          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50627924906",
+          "duration_seconds": 20
+        },
         {
           "id": 50489461091,
           "status": "completed",
@@ -59,15 +68,6 @@
           "updated_at": "2026-12-16T17:38:42Z",
           "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49861654391",
           "duration_seconds": 16
-        },
-        {
-          "id": 49703615400,
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-16T02:40:54Z",
-          "updated_at": "2026-12-16T02:41:09Z",
-          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49703615400",
-          "duration_seconds": 15
         }
       ]
     },
@@ -76,22 +76,31 @@
       "workflow": "revenue-asset-engine.yml",
       "status": "healthy",
       "latest_run": {
-        "id": 50493193544,
+        "id": 50632411113,
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-19T13:29:13Z",
-        "updated_at": "2026-12-19T13:29:25Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50493193544",
-        "duration_seconds": 12,
+        "created_at": "2026-12-20T13:39:23Z",
+        "updated_at": "2026-12-20T13:39:34Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50632411113",
+        "duration_seconds": 11,
         "failed_stage": null
       },
       "last_successful_run": {
-        "id": 50493193544,
-        "updated_at": "2026-12-19T13:29:25Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50493193544",
-        "duration_seconds": 12
+        "id": 50632411113,
+        "updated_at": "2026-12-20T13:39:34Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50632411113",
+        "duration_seconds": 11
       },
       "recent_runs": [
+        {
+          "id": 50632411113,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-20T13:39:23Z",
+          "updated_at": "2026-12-20T13:39:34Z",
+          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50632411113",
+          "duration_seconds": 11
+        },
         {
           "id": 50493193544,
           "status": "completed",
@@ -127,15 +136,6 @@
           "updated_at": "2026-12-16T18:13:53Z",
           "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49869082312",
           "duration_seconds": 8
-        },
-        {
-          "id": 49706843657,
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-16T03:04:15Z",
-          "updated_at": "2026-12-16T03:04:24Z",
-          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49706843657",
-          "duration_seconds": 9
         }
       ]
     },
@@ -144,22 +144,31 @@
       "workflow": "build-issue-generator.yml",
       "status": "healthy",
       "latest_run": {
-        "id": 50493955211,
+        "id": 50633364925,
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-19T13:37:00Z",
-        "updated_at": "2026-12-19T13:37:13Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50493955211",
+        "created_at": "2026-12-20T13:48:35Z",
+        "updated_at": "2026-12-20T13:48:48Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50633364925",
         "duration_seconds": 13,
         "failed_stage": null
       },
       "last_successful_run": {
-        "id": 50493955211,
-        "updated_at": "2026-12-19T13:37:13Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50493955211",
+        "id": 50633364925,
+        "updated_at": "2026-12-20T13:48:48Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50633364925",
         "duration_seconds": 13
       },
       "recent_runs": [
+        {
+          "id": 50633364925,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-20T13:48:35Z",
+          "updated_at": "2026-12-20T13:48:48Z",
+          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50633364925",
+          "duration_seconds": 13
+        },
         {
           "id": 50493955211,
           "status": "completed",
@@ -195,15 +204,6 @@
           "updated_at": "2026-12-16T18:24:08Z",
           "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49871286752",
           "duration_seconds": 7
-        },
-        {
-          "id": 49708118228,
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-16T03:13:09Z",
-          "updated_at": "2026-12-16T03:13:18Z",
-          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49708118228",
-          "duration_seconds": 9
         }
       ]
     },
@@ -212,22 +212,31 @@
       "workflow": "youtube-opportunity.yml",
       "status": "healthy",
       "latest_run": {
-        "id": 50494820523,
+        "id": 50634479105,
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-19T13:46:13Z",
-        "updated_at": "2026-12-19T13:46:27Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50494820523",
-        "duration_seconds": 14,
+        "created_at": "2026-12-20T13:59:58Z",
+        "updated_at": "2026-12-20T14:00:09Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50634479105",
+        "duration_seconds": 11,
         "failed_stage": null
       },
       "last_successful_run": {
-        "id": 50494820523,
-        "updated_at": "2026-12-19T13:46:27Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50494820523",
-        "duration_seconds": 14
+        "id": 50634479105,
+        "updated_at": "2026-12-20T14:00:09Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50634479105",
+        "duration_seconds": 11
       },
       "recent_runs": [
+        {
+          "id": 50634479105,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-20T13:59:58Z",
+          "updated_at": "2026-12-20T14:00:09Z",
+          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50634479105",
+          "duration_seconds": 11
+        },
         {
           "id": 50494820523,
           "status": "completed",
@@ -263,15 +272,6 @@
           "updated_at": "2026-12-16T18:36:17Z",
           "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49873820860",
           "duration_seconds": 9
-        },
-        {
-          "id": 49709695211,
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-16T03:24:16Z",
-          "updated_at": "2026-12-16T03:24:24Z",
-          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49709695211",
-          "duration_seconds": 8
         }
       ]
     },
@@ -280,22 +280,31 @@
       "workflow": "youtube-live-research.yml",
       "status": "healthy",
       "latest_run": {
-        "id": 50498769315,
+        "id": 50639013698,
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-19T14:26:19Z",
-        "updated_at": "2026-12-19T14:26:33Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50498769315",
-        "duration_seconds": 14,
+        "created_at": "2026-12-20T14:42:39Z",
+        "updated_at": "2026-12-20T14:42:55Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50639013698",
+        "duration_seconds": 16,
         "failed_stage": null
       },
       "last_successful_run": {
-        "id": 50498769315,
-        "updated_at": "2026-12-19T14:26:33Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50498769315",
-        "duration_seconds": 14
+        "id": 50639013698,
+        "updated_at": "2026-12-20T14:42:55Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50639013698",
+        "duration_seconds": 16
       },
       "recent_runs": [
+        {
+          "id": 50639013698,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-20T14:42:39Z",
+          "updated_at": "2026-12-20T14:42:55Z",
+          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50639013698",
+          "duration_seconds": 16
+        },
         {
           "id": 50498769315,
           "status": "completed",
@@ -331,15 +340,6 @@
           "updated_at": "2026-12-16T19:02:55Z",
           "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49879368070",
           "duration_seconds": 11
-        },
-        {
-          "id": 49713330618,
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-16T03:50:33Z",
-          "updated_at": "2026-12-16T03:50:45Z",
-          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49713330618",
-          "duration_seconds": 12
         }
       ]
     },
@@ -348,22 +348,31 @@
       "workflow": "github-health.yml",
       "status": "healthy",
       "latest_run": {
-        "id": 50500911556,
+        "id": 50640521015,
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-19T14:48:04Z",
-        "updated_at": "2026-12-19T14:48:17Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50500911556",
+        "created_at": "2026-12-20T14:57:05Z",
+        "updated_at": "2026-12-20T14:57:18Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50640521015",
         "duration_seconds": 13,
         "failed_stage": null
       },
       "last_successful_run": {
-        "id": 50500911556,
-        "updated_at": "2026-12-19T14:48:17Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50500911556",
+        "id": 50640521015,
+        "updated_at": "2026-12-20T14:57:18Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50640521015",
         "duration_seconds": 13
       },
       "recent_runs": [
+        {
+          "id": 50640521015,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-20T14:57:05Z",
+          "updated_at": "2026-12-20T14:57:18Z",
+          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50640521015",
+          "duration_seconds": 13
+        },
         {
           "id": 50500911556,
           "status": "completed",
@@ -399,15 +408,6 @@
           "updated_at": "2026-12-16T19:13:08Z",
           "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49881533138",
           "duration_seconds": 11
-        },
-        {
-          "id": 49714482034,
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-16T03:59:17Z",
-          "updated_at": "2026-12-16T03:59:32Z",
-          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49714482034",
-          "duration_seconds": 15
         }
       ]
     },
@@ -416,22 +416,31 @@
       "workflow": "problem-detector.yml",
       "status": "healthy",
       "latest_run": {
-        "id": 50502694809,
+        "id": 50643315921,
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-19T15:05:59Z",
-        "updated_at": "2026-12-19T15:06:16Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50502694809",
-        "duration_seconds": 17,
+        "created_at": "2026-12-20T15:22:44Z",
+        "updated_at": "2026-12-20T15:22:59Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50643315921",
+        "duration_seconds": 15,
         "failed_stage": null
       },
       "last_successful_run": {
-        "id": 50502694809,
-        "updated_at": "2026-12-19T15:06:16Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50502694809",
-        "duration_seconds": 17
+        "id": 50643315921,
+        "updated_at": "2026-12-20T15:22:59Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50643315921",
+        "duration_seconds": 15
       },
       "recent_runs": [
+        {
+          "id": 50643315921,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-20T15:22:44Z",
+          "updated_at": "2026-12-20T15:22:59Z",
+          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50643315921",
+          "duration_seconds": 15
+        },
         {
           "id": 50502694809,
           "status": "completed",
@@ -467,15 +476,6 @@
           "updated_at": "2026-12-16T19:34:32Z",
           "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49885965338",
           "duration_seconds": 21
-        },
-        {
-          "id": 49718570923,
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-16T04:28:58Z",
-          "updated_at": "2026-12-16T04:29:13Z",
-          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49718570923",
-          "duration_seconds": 15
         }
       ]
     },
@@ -484,22 +484,40 @@
       "workflow": "action-queue.yml",
       "status": "healthy",
       "latest_run": {
-        "id": 50503960597,
+        "id": 50644073855,
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-19T15:18:18Z",
-        "updated_at": "2026-12-19T15:18:31Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50503960597",
+        "created_at": "2026-12-20T15:29:51Z",
+        "updated_at": "2026-12-20T15:30:04Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50644073855",
         "duration_seconds": 13,
         "failed_stage": null
       },
       "last_successful_run": {
-        "id": 50503960597,
-        "updated_at": "2026-12-19T15:18:31Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50503960597",
+        "id": 50644073855,
+        "updated_at": "2026-12-20T15:30:04Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50644073855",
         "duration_seconds": 13
       },
       "recent_runs": [
+        {
+          "id": 50644073855,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-20T15:29:51Z",
+          "updated_at": "2026-12-20T15:30:04Z",
+          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50644073855",
+          "duration_seconds": 13
+        },
+        {
+          "id": 50626640418,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-20T12:42:48Z",
+          "updated_at": "2026-12-20T12:43:13Z",
+          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50626640418",
+          "duration_seconds": 25
+        },
         {
           "id": 50503960597,
           "status": "completed",
@@ -526,24 +544,6 @@
           "updated_at": "2026-12-18T16:01:03Z",
           "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50332996768",
           "duration_seconds": 15
-        },
-        {
-          "id": 50301616258,
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-18T13:07:26Z",
-          "updated_at": "2026-12-18T13:07:41Z",
-          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50301616258",
-          "duration_seconds": 15
-        },
-        {
-          "id": 50097603589,
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-17T16:11:45Z",
-          "updated_at": "2026-12-17T16:12:00Z",
-          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50097603589",
-          "duration_seconds": 15
         }
       ]
     },
@@ -552,22 +552,31 @@
       "workflow": "os-intelligence.yml",
       "status": "healthy",
       "latest_run": {
-        "id": 50505475033,
+        "id": 50645804159,
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-19T15:33:10Z",
-        "updated_at": "2026-12-19T15:33:30Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50505475033",
-        "duration_seconds": 20,
+        "created_at": "2026-12-20T15:45:45Z",
+        "updated_at": "2026-12-20T15:45:58Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50645804159",
+        "duration_seconds": 13,
         "failed_stage": null
       },
       "last_successful_run": {
-        "id": 50505475033,
-        "updated_at": "2026-12-19T15:33:30Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50505475033",
-        "duration_seconds": 20
+        "id": 50645804159,
+        "updated_at": "2026-12-20T15:45:58Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50645804159",
+        "duration_seconds": 13
       },
       "recent_runs": [
+        {
+          "id": 50645804159,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-20T15:45:45Z",
+          "updated_at": "2026-12-20T15:45:58Z",
+          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50645804159",
+          "duration_seconds": 13
+        },
         {
           "id": 50505475033,
           "status": "completed",
@@ -603,15 +612,6 @@
           "updated_at": "2026-12-16T19:59:56Z",
           "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49891273051",
           "duration_seconds": 11
-        },
-        {
-          "id": 49721373530,
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-16T04:49:50Z",
-          "updated_at": "2026-12-16T04:50:02Z",
-          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49721373530",
-          "duration_seconds": 12
         }
       ]
     },
@@ -620,22 +620,31 @@
       "workflow": "failure-intelligence.yml",
       "status": "healthy",
       "latest_run": {
-        "id": 50504480176,
+        "id": 50644662160,
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-19T15:23:18Z",
-        "updated_at": "2026-12-19T15:23:29Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50504480176",
-        "duration_seconds": 11,
+        "created_at": "2026-12-20T15:35:02Z",
+        "updated_at": "2026-12-20T15:35:14Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50644662160",
+        "duration_seconds": 12,
         "failed_stage": null
       },
       "last_successful_run": {
-        "id": 50504480176,
-        "updated_at": "2026-12-19T15:23:29Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50504480176",
-        "duration_seconds": 11
+        "id": 50644662160,
+        "updated_at": "2026-12-20T15:35:14Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50644662160",
+        "duration_seconds": 12
       },
       "recent_runs": [
+        {
+          "id": 50644662160,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-20T15:35:02Z",
+          "updated_at": "2026-12-20T15:35:14Z",
+          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50644662160",
+          "duration_seconds": 12
+        },
         {
           "id": 50504480176,
           "status": "completed",
@@ -671,15 +680,6 @@
           "updated_at": "2026-12-16T19:48:49Z",
           "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49888996822",
           "duration_seconds": 9
-        },
-        {
-          "id": 49720080002,
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-16T04:40:08Z",
-          "updated_at": "2026-12-16T04:40:18Z",
-          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49720080002",
-          "duration_seconds": 10
         }
       ]
     },
@@ -688,22 +688,31 @@
       "workflow": "remediation-queue.yml",
       "status": "healthy",
       "latest_run": {
-        "id": 50504839427,
+        "id": 50645177034,
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-19T15:26:57Z",
-        "updated_at": "2026-12-19T15:27:09Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50504839427",
-        "duration_seconds": 12,
+        "created_at": "2026-12-20T15:39:57Z",
+        "updated_at": "2026-12-20T15:40:11Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50645177034",
+        "duration_seconds": 14,
         "failed_stage": null
       },
       "last_successful_run": {
-        "id": 50504839427,
-        "updated_at": "2026-12-19T15:27:09Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50504839427",
-        "duration_seconds": 12
+        "id": 50645177034,
+        "updated_at": "2026-12-20T15:40:11Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50645177034",
+        "duration_seconds": 14
       },
       "recent_runs": [
+        {
+          "id": 50645177034,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-20T15:39:57Z",
+          "updated_at": "2026-12-20T15:40:11Z",
+          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50645177034",
+          "duration_seconds": 14
+        },
         {
           "id": 50504839427,
           "status": "completed",
@@ -739,39 +748,39 @@
           "updated_at": "2026-12-16T19:54:14Z",
           "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49890119100",
           "duration_seconds": 9
-        },
-        {
-          "id": 49720537731,
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-16T04:43:35Z",
-          "updated_at": "2026-12-16T04:43:45Z",
-          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49720537731",
-          "duration_seconds": 10
         }
       ]
     },
     {
       "name": "Remediation runbooks",
       "workflow": "remediation-runbooks.yml",
-      "status": "warning",
+      "status": "healthy",
       "latest_run": {
-        "id": 50505502823,
+        "id": 50645844286,
         "status": "completed",
-        "conclusion": "failure",
-        "created_at": "2026-12-19T15:33:26Z",
-        "updated_at": "2026-12-19T15:33:37Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50505502823",
-        "duration_seconds": 11,
-        "failed_stage": "build"
+        "conclusion": "success",
+        "created_at": "2026-12-20T15:46:08Z",
+        "updated_at": "2026-12-20T15:46:21Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50645844286",
+        "duration_seconds": 13,
+        "failed_stage": null
       },
       "last_successful_run": {
-        "id": 50338122019,
-        "updated_at": "2026-12-18T16:27:37Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50338122019",
-        "duration_seconds": 15
+        "id": 50645844286,
+        "updated_at": "2026-12-20T15:46:21Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50645844286",
+        "duration_seconds": 13
       },
       "recent_runs": [
+        {
+          "id": 50645844286,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-20T15:46:08Z",
+          "updated_at": "2026-12-20T15:46:21Z",
+          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50645844286",
+          "duration_seconds": 13
+        },
         {
           "id": 50505502823,
           "status": "completed",
@@ -807,15 +816,6 @@
           "updated_at": "2026-12-16T20:00:10Z",
           "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49891330521",
           "duration_seconds": 9
-        },
-        {
-          "id": 49721412936,
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-16T04:50:07Z",
-          "updated_at": "2026-12-16T04:50:14Z",
-          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49721412936",
-          "duration_seconds": 7
         }
       ]
     },
@@ -824,22 +824,31 @@
       "workflow": "change-verification.yml",
       "status": "healthy",
       "latest_run": {
-        "id": 50339292608,
+        "id": 50506031485,
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-18T16:33:24Z",
-        "updated_at": "2026-12-18T16:33:39Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50339292608",
-        "duration_seconds": 15,
+        "created_at": "2026-12-19T15:38:40Z",
+        "updated_at": "2026-12-19T15:38:50Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50506031485",
+        "duration_seconds": 10,
         "failed_stage": null
       },
       "last_successful_run": {
-        "id": 50339292608,
-        "updated_at": "2026-12-18T16:33:39Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50339292608",
-        "duration_seconds": 15
+        "id": 50506031485,
+        "updated_at": "2026-12-19T15:38:50Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50506031485",
+        "duration_seconds": 10
       },
       "recent_runs": [
+        {
+          "id": 50506031485,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-19T15:38:40Z",
+          "updated_at": "2026-12-19T15:38:50Z",
+          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50506031485",
+          "duration_seconds": 10
+        },
         {
           "id": 50339292608,
           "status": "completed",
@@ -875,15 +884,6 @@
           "updated_at": "2026-12-16T04:53:54Z",
           "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49721899094",
           "duration_seconds": 10
-        },
-        {
-          "id": 49494332094,
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-15T08:07:48Z",
-          "updated_at": "2026-12-15T08:07:56Z",
-          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49494332094",
-          "duration_seconds": 8
         }
       ]
     },
@@ -892,22 +892,31 @@
       "workflow": "verification-history.yml",
       "status": "healthy",
       "latest_run": {
-        "id": 50341368416,
+        "id": 50507357595,
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-18T16:44:24Z",
-        "updated_at": "2026-12-18T16:44:37Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50341368416",
-        "duration_seconds": 13,
+        "created_at": "2026-12-19T15:51:43Z",
+        "updated_at": "2026-12-19T15:51:57Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50507357595",
+        "duration_seconds": 14,
         "failed_stage": null
       },
       "last_successful_run": {
-        "id": 50341368416,
-        "updated_at": "2026-12-18T16:44:37Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50341368416",
-        "duration_seconds": 13
+        "id": 50507357595,
+        "updated_at": "2026-12-19T15:51:57Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50507357595",
+        "duration_seconds": 14
       },
       "recent_runs": [
+        {
+          "id": 50507357595,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-19T15:51:43Z",
+          "updated_at": "2026-12-19T15:51:57Z",
+          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50507357595",
+          "duration_seconds": 14
+        },
         {
           "id": 50341368416,
           "status": "completed",
@@ -943,15 +952,6 @@
           "updated_at": "2026-12-16T05:00:03Z",
           "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49722697109",
           "duration_seconds": 10
-        },
-        {
-          "id": 49498806817,
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-15T08:35:10Z",
-          "updated_at": "2026-12-15T08:35:19Z",
-          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49498806817",
-          "duration_seconds": 9
         }
       ]
     },
@@ -960,17 +960,26 @@
       "workflow": "resolution-ledger.yml",
       "status": "warning",
       "latest_run": {
-        "id": 50342555374,
+        "id": 50507935636,
         "status": "completed",
         "conclusion": "failure",
-        "created_at": "2026-12-18T16:50:41Z",
-        "updated_at": "2026-12-18T16:50:54Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50342555374",
+        "created_at": "2026-12-19T15:57:28Z",
+        "updated_at": "2026-12-19T15:57:41Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50507935636",
         "duration_seconds": 13,
         "failed_stage": "ledger"
       },
       "last_successful_run": null,
       "recent_runs": [
+        {
+          "id": 50507935636,
+          "status": "completed",
+          "conclusion": "failure",
+          "created_at": "2026-12-19T15:57:28Z",
+          "updated_at": "2026-12-19T15:57:41Z",
+          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50507935636",
+          "duration_seconds": 13
+        },
         {
           "id": 50342555374,
           "status": "completed",
@@ -1006,15 +1015,6 @@
           "updated_at": "2026-12-16T05:06:04Z",
           "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49723548974",
           "duration_seconds": 9
-        },
-        {
-          "id": 49500871437,
-          "status": "completed",
-          "conclusion": "failure",
-          "created_at": "2026-12-15T08:47:29Z",
-          "updated_at": "2026-12-15T08:47:36Z",
-          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49500871437",
-          "duration_seconds": 7
         }
       ]
     },
@@ -1023,22 +1023,31 @@
       "workflow": "resolution-sla.yml",
       "status": "healthy",
       "latest_run": {
-        "id": 50343599798,
+        "id": 50508566816,
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-18T16:56:13Z",
-        "updated_at": "2026-12-18T16:56:27Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50343599798",
-        "duration_seconds": 14,
+        "created_at": "2026-12-19T16:03:31Z",
+        "updated_at": "2026-12-19T16:03:50Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50508566816",
+        "duration_seconds": 19,
         "failed_stage": null
       },
       "last_successful_run": {
-        "id": 50343599798,
-        "updated_at": "2026-12-18T16:56:27Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50343599798",
-        "duration_seconds": 14
+        "id": 50508566816,
+        "updated_at": "2026-12-19T16:03:50Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50508566816",
+        "duration_seconds": 19
       },
       "recent_runs": [
+        {
+          "id": 50508566816,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-19T16:03:31Z",
+          "updated_at": "2026-12-19T16:03:50Z",
+          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50508566816",
+          "duration_seconds": 19
+        },
         {
           "id": 50343599798,
           "status": "completed",
@@ -1074,15 +1083,6 @@
           "updated_at": "2026-12-16T05:14:39Z",
           "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49724768869",
           "duration_seconds": 9
-        },
-        {
-          "id": 49502455667,
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-15T08:56:53Z",
-          "updated_at": "2026-12-15T08:57:01Z",
-          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49502455667",
-          "duration_seconds": 8
         }
       ]
     },
@@ -1091,22 +1091,31 @@
       "workflow": "resolution-bottlenecks.yml",
       "status": "healthy",
       "latest_run": {
-        "id": 50350423893,
+        "id": 50513067231,
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-18T17:32:14Z",
-        "updated_at": "2026-12-18T17:32:27Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50350423893",
+        "created_at": "2026-12-19T16:47:00Z",
+        "updated_at": "2026-12-19T16:47:13Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50513067231",
         "duration_seconds": 13,
         "failed_stage": null
       },
       "last_successful_run": {
-        "id": 50350423893,
-        "updated_at": "2026-12-18T17:32:27Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50350423893",
+        "id": 50513067231,
+        "updated_at": "2026-12-19T16:47:13Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50513067231",
         "duration_seconds": 13
       },
       "recent_runs": [
+        {
+          "id": 50513067231,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-19T16:47:00Z",
+          "updated_at": "2026-12-19T16:47:13Z",
+          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50513067231",
+          "duration_seconds": 13
+        },
         {
           "id": 50350423893,
           "status": "completed",
@@ -1142,15 +1151,6 @@
           "updated_at": "2026-12-16T05:44:56Z",
           "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49728944819",
           "duration_seconds": 8
-        },
-        {
-          "id": 49511860658,
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-15T09:49:50Z",
-          "updated_at": "2026-12-15T09:50:00Z",
-          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49511860658",
-          "duration_seconds": 10
         }
       ]
     },
@@ -1159,22 +1159,31 @@
       "workflow": "resolution-trends.yml",
       "status": "healthy",
       "latest_run": {
-        "id": 50351994391,
+        "id": 50514174385,
         "status": "completed",
         "conclusion": "success",
-        "created_at": "2026-12-18T17:40:39Z",
-        "updated_at": "2026-12-18T17:40:52Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50351994391",
-        "duration_seconds": 13,
+        "created_at": "2026-12-19T16:57:57Z",
+        "updated_at": "2026-12-19T16:58:08Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50514174385",
+        "duration_seconds": 11,
         "failed_stage": null
       },
       "last_successful_run": {
-        "id": 50351994391,
-        "updated_at": "2026-12-18T17:40:52Z",
-        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50351994391",
-        "duration_seconds": 13
+        "id": 50514174385,
+        "updated_at": "2026-12-19T16:58:08Z",
+        "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50514174385",
+        "duration_seconds": 11
       },
       "recent_runs": [
+        {
+          "id": 50514174385,
+          "status": "completed",
+          "conclusion": "success",
+          "created_at": "2026-12-19T16:57:57Z",
+          "updated_at": "2026-12-19T16:58:08Z",
+          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/50514174385",
+          "duration_seconds": 11
+        },
         {
           "id": 50351994391,
           "status": "completed",
@@ -1210,15 +1219,6 @@
           "updated_at": "2026-12-16T05:54:17Z",
           "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49730201739",
           "duration_seconds": 14
-        },
-        {
-          "id": 49513887916,
-          "status": "completed",
-          "conclusion": "success",
-          "created_at": "2026-12-15T10:01:01Z",
-          "updated_at": "2026-12-15T10:01:10Z",
-          "html_url": "https://github.com/LaxmanNepal/automation/actions/runs/49513887916",
-          "duration_seconds": 9
         }
       ]
     }
