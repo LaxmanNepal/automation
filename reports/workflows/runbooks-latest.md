@@ -2,25 +2,12 @@
 
 Deterministic review checklists generated from remediation evidence.
 
-Generated: 2026-12-20T15:46:16.967102+00:00
+Generated: 2026-12-21T19:54:41.318286+00:00
 
-## 1. Remediation runbooks
-- Stage: build
-- Priority: normal
-- Evidence: https://github.com/LaxmanNepal/automation/actions/runs/50505502823
-- Root cause: **unverified**
-- Checklist:
-  1. Open the linked workflow run.
-  2. Inspect the failed job and relevant step logs.
-  3. Confirm whether the failure is reproducible or transient.
-  4. Identify the smallest evidence-backed corrective change.
-  5. Review the proposed change before editing code.
-  6. Run the relevant validation workflow after the change.
-
-## 2. Resolution ledger
+## 1. Resolution ledger
 - Stage: ledger
 - Priority: normal
-- Evidence: https://github.com/LaxmanNepal/automation/actions/runs/50342555374
+- Evidence: https://github.com/LaxmanNepal/automation/actions/runs/50507935636
 - Root cause: **unverified**
 - Checklist:
   1. Open the linked workflow run.
