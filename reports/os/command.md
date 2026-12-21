@@ -1,6 +1,6 @@
 # Daily Command
 
-Generated: 2026-12-20T15:45:55.863818+00:00
+Generated: 2026-12-21T19:54:08.032022+00:00
 
 1. Review problems findings and select a human-approved next step — problems / high
 2. Review money findings and select a human-approved next step — money / high
