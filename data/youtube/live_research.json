@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:04:23.414803+00:00",
+  "generated_at": "2026-12-22T16:01:33.313221+00:00",
   "source": "Google News RSS; optional YouTube Data API",
   "count": 6,
   "topics": [
@@ -34,9 +34,9 @@
       "freshness": "evergreen",
       "freshness_signal": 0,
       "google_news": {
-        "ok": true,
+        "ok": false,
         "result_count": 0,
-        "recent_titles": []
+        "error": "HTTP Error 429: Too Many Requests"
       },
       "youtube_search": {
         "enabled": false
@@ -72,17 +72,11 @@
       "format": "review/comparison",
       "monetization": "software/tools audience",
       "freshness": "verify-current",
-      "freshness_signal": 10,
+      "freshness_signal": 0,
       "google_news": {
-        "ok": true,
-        "result_count": 10,
-        "recent_titles": [
-          "AI Deals 2026: Every Way to Save on AI Tools That Works - Fello AI",
-          "5 Free AI Tools That Might Actually Save You Time In 2026 - SlashGear",
-          "15 AI Tools That Are Actually Saving Businesses Time - Entrepreneur",
-          "The best AI tools for social media content creation in 2026 - Hootsuite Blog",
-          "We Tested the 10 Best AI Productivity Tools in 2026 - Memeburn"
-        ]
+        "ok": false,
+        "result_count": 0,
+        "error": "HTTP Error 429: Too Many Requests"
       },
       "youtube_search": {
         "enabled": false
@@ -131,9 +125,9 @@
         "recent_titles": [
           "Our top Adobe alternative has 30% off photo and video editing apps for Black Friday - TechRadar",
           "What Is the Best Kling AI Alternative for Fast, High-Quality Creator Visuals? - Quasa.io",
-          "5 free and open-source (FOSS) apps that are better than paid alternatives - How-To Geek",
           "10 Best SendGrid Alternatives for Its Email Template Builder - Designmodo",
-          "7 Best Free Google Antigravity Alternatives in 2026 - Emergent"
+          "7 Best Free Google Antigravity Alternatives in 2026 - Emergent",
+          "5 ChatGPT Alternatives to Know in 2027 (+ More to Consider) - Coursera"
         ]
       },
       "youtube_search": {
