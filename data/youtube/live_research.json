@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:01:33.313221+00:00",
+  "generated_at": "2026-12-23T15:55:00.213488+00:00",
   "source": "Google News RSS; optional YouTube Data API",
   "count": 6,
   "topics": [
@@ -34,9 +34,9 @@
       "freshness": "evergreen",
       "freshness_signal": 0,
       "google_news": {
-        "ok": false,
+        "ok": true,
         "result_count": 0,
-        "error": "HTTP Error 429: Too Many Requests"
+        "recent_titles": []
       },
       "youtube_search": {
         "enabled": false
@@ -72,11 +72,17 @@
       "format": "review/comparison",
       "monetization": "software/tools audience",
       "freshness": "verify-current",
-      "freshness_signal": 0,
+      "freshness_signal": 10,
       "google_news": {
-        "ok": false,
-        "result_count": 0,
-        "error": "HTTP Error 429: Too Many Requests"
+        "ok": true,
+        "result_count": 10,
+        "recent_titles": [
+          "AI Deals 2026: Every Way to Save on AI Tools That Works - Fello AI",
+          "5 Free AI Tools That Might Actually Save You Time In 2026 - SlashGear",
+          "15 AI Tools That Are Actually Saving Businesses Time - Entrepreneur",
+          "We Tested the 10 Best AI Productivity Tools in 2026 - Memeburn",
+          "The best AI tools for social media content creation in 2026 - Hootsuite Blog"
+        ]
       },
       "youtube_search": {
         "enabled": false
@@ -100,8 +106,8 @@
           "AI in manufacturing: Advancing productivity and automating workflows - Microsoft",
           "Business Automation: Types and Applications for 2026 - Shopify",
           "How to Automate a Process for Maximum Efficiency - Coursera",
-          "10 Best Free Project Management Tools for Enterprises in 2026 - ET CIO",
-          "7 Social Media Automation Tools That Will Make Your Job Easier - Hootsuite Blog"
+          "7 Social Media Automation Tools That Will Make Your Job Easier - Hootsuite Blog",
+          "These 5 everyday tasks are perfect for automation (with free tools) - MakeUseOf"
         ]
       },
       "youtube_search": {
