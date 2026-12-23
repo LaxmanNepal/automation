@@ -2,11 +2,11 @@
 
 | Priority | Category | Action | Reason |
 |---:|---|---|---|
-| 55 | problem | Stale issue: #10 Workflow failing: pages build and deployment | Unchanged for about 75 days: https://github.com/LaxmanNepal/automation/issues/10 |
-| 55 | problem | Stale issue: #11 Workflow failing: Laxman OS - GitHub Health | Unchanged for about 53 days: https://github.com/LaxmanNepal/automation/issues/11 |
+| 55 | problem | Stale issue: #10 Workflow failing: pages build and deployment | Unchanged for about 76 days: https://github.com/LaxmanNepal/automation/issues/10 |
+| 55 | problem | Stale issue: #11 Workflow failing: Laxman OS - GitHub Health | Unchanged for about 54 days: https://github.com/LaxmanNepal/automation/issues/11 |
 | 55 | problem | Stale issue: #12 Workflow failing: pages build and deployment | Unchanged for about 46 days: https://github.com/LaxmanNepal/automation/issues/12 |
-| 55 | problem | Stale issue: #13 Workflow failing: YouTube Opportunity Engine | Unchanged for about 42 days: https://github.com/LaxmanNepal/automation/issues/13 |
-| 55 | problem | Stale issue: #9 Workflow failing: pages build and deployment | Unchanged for about 77 days: https://github.com/LaxmanNepal/automation/issues/9 |
+| 55 | problem | Stale issue: #13 Workflow failing: YouTube Opportunity Engine | Unchanged for about 43 days: https://github.com/LaxmanNepal/automation/issues/13 |
+| 55 | problem | Stale issue: #9 Workflow failing: pages build and deployment | Unchanged for about 78 days: https://github.com/LaxmanNepal/automation/issues/9 |
 | 10 | money | Research one monetizable problem for a small tool, template, or guide | Revenue is the top configured priority. |
 | 9 | youtube | Validate and produce: Best free AI tools that actually save time | english channel; intent=comparison; score=7. |
 | 9 | youtube | Validate and produce: How to automate repetitive tasks with free tools | english channel; intent=how-to; score=5. |
