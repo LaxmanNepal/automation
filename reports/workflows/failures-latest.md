@@ -1,16 +1,24 @@
 # Failure Intelligence
 
-Generated: 2026-12-22T17:25:50.890571+00:00
+Generated: 2026-12-23T17:04:16.847768+00:00
 
 Status: **warning**
 
 Repeated failures are grouped by workflow, failed stage, and conclusion. Root causes are not asserted without log evidence.
 
-## 1. Resolution ledger
+## 1. Remediation runbooks
+- Conclusion: `failure`
+- Failed stage: `build`
+- Occurrences in latest telemetry: **1**
+- Evidence: https://github.com/LaxmanNepal/automation/actions/runs/51125410589
+- Root cause: **unverified**
+- Next action: Inspect the linked run and failed job logs, confirm the failing stage, then make a targeted fix.
+
+## 2. Resolution ledger
 - Conclusion: `failure`
 - Failed stage: `ledger`
 - Occurrences in latest telemetry: **1**
-- Evidence: https://github.com/LaxmanNepal/automation/actions/runs/50648883920
+- Evidence: https://github.com/LaxmanNepal/automation/actions/runs/50890335138
 - Root cause: **unverified**
 - Next action: Inspect the linked run and failed job logs, confirm the failing stage, then make a targeted fix.
 
