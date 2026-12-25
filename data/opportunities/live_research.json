@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T14:28:35.432282+00:00",
+  "generated_at": "2026-12-25T14:21:49.623164+00:00",
   "count": 4,
   "opportunities": [
     {
@@ -16,11 +16,11 @@
           "ok": true,
           "result_count": 10,
           "titles": [
-            "In the AI era, skills alone will not save jobs; Nepali employees will also need to learn how to communicate. - TechPana",
-            "Artificial Intelligence in Nepal’s Education System: Policy Directions and Implementation Challenges - Springer Nature Link",
+            "Nepal AI Jobs: 3 Traits Employers Will Seek - shattered.io",
             "Nepali company launches AI tool suitable for the global market, set to automate office tasks - TechPana",
-            "Modernising Nepal’s Justice Through AI - The Rising Nepal",
-            "Ronda Zelezny-Green on how Nepal’s teachers are using AI ‘almost blindly’ - The Kathmandu Post"
+            "Artificial Intelligence in Nepal’s Education System: Policy Directions and Implementation Challenges - Springer Nature Link",
+            "In the AI era, skills alone will not save jobs; Nepali employees will also need to learn how to communicate. - TechPana",
+            "Modernising Nepal’s Justice Through AI - The Rising Nepal"
           ]
         },
         {
@@ -28,11 +28,11 @@
           "ok": true,
           "result_count": 10,
           "titles": [
+            "Nepal AI Jobs: 3 Traits Employers Will Seek - shattered.io",
+            "Nepali company launches AI tool suitable for the global market, set to automate office tasks - TechPana",
+            "Modernising Nepal’s Justice Through AI - The Rising Nepal",
             "In the AI era, skills alone will not save jobs; Nepali employees will also need to learn how to communicate. - TechPana",
-            "7 Firms Eye Nepal’s NPR 50B AI Data Center - shattered.io",
-            "Artificial Intelligence in Nepal’s Education System: Policy Directions and Implementation Challenges - Springer Nature Link",
-            "AI images falsely shared as devastation in Nepal after deadly flood - AFP Fact Check",
-            "Modernising Nepal’s Justice Through AI - The Rising Nepal"
+            "7 Firms Eye Nepal’s NPR 50B AI Data Center - shattered.io"
           ]
         },
         {
@@ -40,11 +40,11 @@
           "ok": true,
           "result_count": 10,
           "titles": [
-            "ChatGPT can now be used in Google Sheets and Excel; here are the new features - TechPana",
-            "Suspension inspires Sagorika to excel in final - New Age BD",
             "Data in photos can now be directly transferred to Microsoft Excel - TechPana",
+            "ChatGPT can now be used in Google Sheets and Excel; here are the new features - TechPana",
             "Chirag Goyal appointed director of Excel Development Bank - The Himalayan Times",
-            "It’s a Messi situation in Nepal - Nepali Times"
+            "It’s a Messi situation in Nepal - Nepali Times",
+            "Faith, frenzy, and the future of democracy - Nepalnews.com"
           ]
         }
       ],
@@ -65,10 +65,10 @@
           "result_count": 10,
           "titles": [
             "New tools to power your creation journey from start to finish - blog.youtube",
-            "Creator Marketing Platform GRIN Expands YouTube Tools With Payments And Ad Boosting - Net Influencer",
             "YouTube unveils AI creator tools, shopping features at annual event - Reuters",
-            "YouTube adds AI-assisted effects creation for Shorts - Social Media Today",
-            "YouTube adds new creator tools like video A/B testing, dynamic thumbnails, and live dubbing - TechCrunch"
+            "Creator Marketing Platform GRIN Expands YouTube Tools With Payments And Ad Boosting - Net Influencer",
+            "YouTube adds new creator tools like video A/B testing, dynamic thumbnails, and live dubbing - TechCrunch",
+            "YouTube is building AI creator tools that do almost everything for them - The Verge"
           ]
         },
         {
@@ -80,7 +80,7 @@
             "YouTube Automation with AI - Metricool",
             "The Secret to $50K/Month with Faceless YouTube AI Driven Channels - Fello AI",
             "How to Make Viral Roblox Short Using ONLY AI - YouTube Automation Tutorial - YouTube",
-            "How I Built a CLI Tool to Bulk Upload YouTube Videos With One Command - HackerNoon"
+            "Tube Claw AI Review 2026: Is This the Best AI Tool for YouTube Growth? - HackMD"
           ]
         },
         {
@@ -88,11 +88,11 @@
           "ok": true,
           "result_count": 10,
           "titles": [
+            "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator — plans start at $9.99 per month while Generative Erase stays free - Tom's Hardware",
+            "Microsoft locks Notepad AI writing tools and Paint Image Creator behind Microsoft 365 - MLQ.ai",
             "Best Free AI Image Generator 2026: 10 Tools Tested - Fello AI",
-            "Roblox Alternatives: Minecraft vs Fortnite, $900M+ Paid - shattered.io",
             "Content Creation Tools: 20+ Free and Paid Picks (2026) - Shopify",
-            "Apple Creator Studio Adds New Creation Tools and Intelligence Features - TidBITS",
-            "Roblox launches creator program for devs to bring games to its platform for free - GamesIndustry.biz"
+            "Apple Creator Studio Adds New Creation Tools and Intelligence Features - TidBITS"
           ]
         }
       ],
@@ -105,15 +105,15 @@
       "asset": "Calculator, generator, template, or workflow utility",
       "monetization": "AdSense, leads, paid templates",
       "queries": "[\"small business productivity tools\", \"freelancer tools\", \"business templates\"]",
-      "freshness_signal": 30,
+      "freshness_signal": 20,
       "signals": [
         {
           "query": "small business productivity tools",
           "ok": true,
           "result_count": 10,
           "titles": [
-            "Top 32 Small Business Tools To Try Today - Salesforce",
             "10 Collaboration Tools for Small Business Teams - U.S. Chamber of Commerce",
+            "Top 32 Small Business Tools To Try Today - Salesforce",
             "Meta Expands Muse To Small Businesses — AI Agent Can Connect With Payments, Commerce And Productivity Tools - Yahoo Finance",
             "Future of AI for Small Businesses - Microsoft",
             "Google announces new Gemini AI productivity tools for business owners - Deccan Herald"
@@ -121,15 +121,9 @@
         },
         {
           "query": "freelancer tools",
-          "ok": true,
-          "result_count": 10,
-          "titles": [
-            "Freelancing and AI: How to leverage tools without compromising ethics — or creativity - Association of Health Care Journalists",
-            "Rough Cuts on a Freelancer’s Clock - Understanding Adobe Premiere’s AI tools by PVC News Staff, for Adobe - - ProVideo Coalition",
-            "7 tools and tips for getting — and staying — organized as a freelancer - Association of Health Care Journalists",
-            "New York Times Issues Stern Warning to Its Freelance Writers About AI Use - Futurism",
-            "11 best AI tools for freelancers to work smarter in 2026 - Hostinger"
-          ]
+          "ok": false,
+          "result_count": 0,
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "query": "business templates",
@@ -139,7 +133,7 @@
             "OpenDesign Launches OpenTV with 200+ Templates to Expand Its Open-Source AI Creative Suite - Business Insider",
             "Voqado Pairs Free Print Templates With Custom Business Card Printing - Montgomery Advertiser",
             "Build infographic and report templates in ArcGIS Business Analyst Pro - Esri",
-            "10 Best Cheap Website Builders Of 2027 - Forbes",
+            "Commerce Ministry Introduces Unified Corporate Contract Template to Ease Business Procedures - وكالة الأنباء السعودية",
             "Canva Unveils 20,000 Video Templates to Elevate YouTube Shorts Creation - Small Business Trends"
           ]
         }
@@ -160,11 +154,11 @@
           "ok": true,
           "result_count": 10,
           "titles": [
-            "OpenAI Skydive already has a free, open-source alternative, and it works with local LLMs, Claude, and Gemini - XDA",
             "Where Microsoft Office still runs circles around free alternatives - PCWorld",
-            "Could this free software finally break Adobe’s grip on photographers? Meet Greycard - Digital Camera World",
+            "OpenAI Skydive already has a free, open-source alternative, and it works with local LLMs, Claude, and Gemini - XDA",
             "Microsoft To Do is shutting down in 2027. I tried 3 free replacements and stuck with one - Windows Central",
-            "Here is the best photo editing software to use in 2027 - Amateur Photographer"
+            "Here is the best photo editing software to use in 2027 - Amateur Photographer",
+            "Looking for the Best Premiere Pro Alternative? Use Kdenlive - TechPP"
           ]
         },
         {
@@ -176,7 +170,7 @@
             "The Best Free Software: 66 Outstanding Picks Curated by Our Editors - PCMag",
             "These 5 legendary free, open-source apps are better than their expensive paid alternatives - How-To Geek",
             "Best free indoor cycling apps: 6 free alternatives to Zwift - BikeRadar",
-            "7 Adobe Illustrator Alternatives I Tried and Loved (and Why) - G2 Learn Hub"
+            "Best Photo Editing Software in 2027: Top 8 Free and Paid Adobe Photoshop Alternatives - InfotechLead"
           ]
         },
         {
@@ -184,11 +178,11 @@
           "ok": true,
           "result_count": 10,
           "titles": [
-            "Norton Review 2026: Solid Antivirus With Great Safe Browsing Tools and Parental Controls - CNET",
+            "Here is the best photo editing software to use in 2027 - Amateur Photographer",
+            "Replacing Your Office Server? Price Five Years of Cloud Subscriptions First - Money Crashers",
+            "Powered Now vs Tradify - 2026 Comparison - Software Advice",
             "The Best Language Learning App Depends on Your Learning Style - The New York Times",
-            "The Best IT Help Desk Software We've Tested for 2027 - PCMag",
-            "Opcon Automation: Pros, cons, features & 4 alternatives - AIMultiple",
-            "Best Enterprise Legal Management Software: 2026 Comparison Guide - JD Supra"
+            "The Best IT Help Desk Software We've Tested for 2027 - PCMag"
           ]
         }
       ],
