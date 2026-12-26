@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:01:28.415469+00:00",
+  "generated_at": "2026-12-26T14:23:42.564931+00:00",
   "count": 4,
   "assets": [
     {
@@ -81,7 +81,7 @@
       "problem": "Small businesses need simple online productivity utilities",
       "audience": "Small businesses and freelancers",
       "monetization": "AdSense, leads, paid templates",
-      "research_signal": 20,
+      "research_signal": 30,
       "build_effort": "small MVP",
       "suggested_stack": "Existing LaxmanNepal web stack; no paid API required for MVP",
       "mvp": [
