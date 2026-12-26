@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T17:19:29.622690+00:00",
+  "generated_at": "2026-12-26T16:35:54.751783+00:00",
   "status": "warning",
   "runbooks": [
     {
@@ -18,30 +18,11 @@
         "Review the proposed change before editing code.",
         "Run the relevant validation workflow after the change."
       ],
-      "evidence_url": "https://github.com/LaxmanNepal/automation/actions/runs/51400977515",
-      "root_cause_status": "unverified",
-      "human_validation_required": true
-    },
-    {
-      "id": "runbook-rem-os-intelligence.yml::intelligence::failure",
-      "remediation_id": "rem-os-intelligence.yml::intelligence::failure",
-      "workflow": "Unified intelligence",
-      "stage": "intelligence",
-      "priority": "normal",
-      "status": "ready-for-review",
-      "steps": [
-        "Open the linked workflow run.",
-        "Inspect the failed job and relevant step logs.",
-        "Confirm whether the failure is reproducible or transient.",
-        "Identify the smallest evidence-backed corrective change.",
-        "Review the proposed change before editing code.",
-        "Run the relevant validation workflow after the change."
-      ],
-      "evidence_url": "https://github.com/LaxmanNepal/automation/actions/runs/51633872195",
+      "evidence_url": "https://github.com/LaxmanNepal/automation/actions/runs/51637960675",
       "root_cause_status": "unverified",
       "human_validation_required": true
     }
   ],
-  "runbook_count": 2,
+  "runbook_count": 1,
   "human_validation_required": true
 }
