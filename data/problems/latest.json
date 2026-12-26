@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:44:25.415106+00:00",
+  "generated_at": "2026-12-26T15:48:59.510682+00:00",
   "repositories": [
     "LaxmanNepal/automation",
     "LaxmanNepal/laxmannepal"
@@ -18,7 +18,7 @@
       "repository": "LaxmanNepal/automation",
       "kind": "stale_issue",
       "title": "Stale issue: #10 Workflow failing: pages build and deployment",
-      "detail": "Unchanged for about 77 days: https://github.com/LaxmanNepal/automation/issues/10",
+      "detail": "Unchanged for about 78 days: https://github.com/LaxmanNepal/automation/issues/10",
       "priority": 55,
       "fingerprint": "issue:10"
     },
@@ -34,7 +34,7 @@
       "repository": "LaxmanNepal/automation",
       "kind": "stale_issue",
       "title": "Stale issue: #12 Workflow failing: pages build and deployment",
-      "detail": "Unchanged for about 48 days: https://github.com/LaxmanNepal/automation/issues/12",
+      "detail": "Unchanged for about 49 days: https://github.com/LaxmanNepal/automation/issues/12",
       "priority": 55,
       "fingerprint": "issue:12"
     },
@@ -42,7 +42,7 @@
       "repository": "LaxmanNepal/automation",
       "kind": "stale_issue",
       "title": "Stale issue: #13 Workflow failing: YouTube Opportunity Engine",
-      "detail": "Unchanged for about 45 days: https://github.com/LaxmanNepal/automation/issues/13",
+      "detail": "Unchanged for about 46 days: https://github.com/LaxmanNepal/automation/issues/13",
       "priority": 55,
       "fingerprint": "issue:13"
     }
