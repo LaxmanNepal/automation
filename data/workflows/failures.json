@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2026-12-25T17:06:45.161372+00:00",
+  "generated_at": "2026-12-26T16:03:17.886625+00:00",
   "status": "warning",
   "failures": [
     {
@@ -11,38 +11,15 @@
       "conclusion": "failure",
       "occurrences": 1,
       "run_ids": [
-        51400977515
+        51637960675
       ],
-      "latest_run_url": "https://github.com/LaxmanNepal/automation/actions/runs/51400977515",
+      "latest_run_url": "https://github.com/LaxmanNepal/automation/actions/runs/51637960675",
       "evidence": [
         {
-          "run_id": 51400977515,
-          "updated_at": "2026-12-23T18:00:03Z",
-          "url": "https://github.com/LaxmanNepal/automation/actions/runs/51400977515",
+          "run_id": 51637960675,
+          "updated_at": "2026-12-24T17:50:19Z",
+          "url": "https://github.com/LaxmanNepal/automation/actions/runs/51637960675",
           "stage": "ledger",
-          "conclusion": "failure"
-        }
-      ],
-      "suggested_action": "Inspect the linked run and failed job logs, confirm the failing stage, then make a targeted fix.",
-      "root_cause_status": "unverified"
-    },
-    {
-      "fingerprint": "os-intelligence.yml::intelligence::failure",
-      "workflow": "os-intelligence.yml",
-      "name": "Unified intelligence",
-      "failed_stage": "intelligence",
-      "conclusion": "failure",
-      "occurrences": 1,
-      "run_ids": [
-        51633872195
-      ],
-      "latest_run_url": "https://github.com/LaxmanNepal/automation/actions/runs/51633872195",
-      "evidence": [
-        {
-          "run_id": 51633872195,
-          "updated_at": "2026-12-24T17:24:19Z",
-          "url": "https://github.com/LaxmanNepal/automation/actions/runs/51633872195",
-          "stage": "intelligence",
           "conclusion": "failure"
         }
       ],
@@ -50,7 +27,7 @@
       "root_cause_status": "unverified"
     }
   ],
-  "failure_count": 2,
+  "failure_count": 1,
   "coverage": "Latest failed/timed-out/cancelled/action-required workflow runs from the workflow monitor.",
   "human_validation_required": true
 }
