@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T15:02:48.636978+00:00",
+  "generated_at": "2026-12-27T15:30:28.848960+00:00",
   "source": "Google News RSS; optional YouTube Data API",
   "count": 6,
   "topics": [
@@ -104,10 +104,10 @@
         "result_count": 10,
         "recent_titles": [
           "18 Business Automation Tools to Save Time and Scale - U.S. Chamber of Commerce",
-          "AI in manufacturing: Advancing productivity and automating workflows - Microsoft",
           "Business Automation: Types and Applications for 2026 - Shopify",
-          "10 Best Free Project Management Tools for Enterprises in 2026 - ET CIO",
-          "How to Automate a Process for Maximum Efficiency - Coursera"
+          "AI in manufacturing: Advancing productivity and automating workflows - Microsoft",
+          "How to Automate a Process for Maximum Efficiency - Coursera",
+          "10 Best Free Project Management Tools for Enterprises in 2026 - ET CIO"
         ]
       },
       "youtube_search": {
@@ -131,9 +131,9 @@
         "recent_titles": [
           "Our top Adobe alternative has 30% off photo and video editing apps for Black Friday - TechRadar",
           "10 Best SendGrid Alternatives for Its Email Template Builder - Designmodo",
+          "5 free and open-source (FOSS) apps that are better than paid alternatives - How-To Geek",
           "What Is the Best Kling AI Alternative for Fast, High-Quality Creator Visuals? - Quasa.io",
-          "7 Best Free Google Antigravity Alternatives in 2026 - Emergent",
-          "5 ChatGPT Alternatives to Know in 2027 (+ More to Consider) - Coursera"
+          "7 Best Free Google Antigravity Alternatives in 2026 - Emergent"
         ]
       },
       "youtube_search": {
