@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T15:27:57.583490+00:00",
+  "generated_at": "2026-12-31T15:37:29.552571+00:00",
   "count": 4,
   "assets": [
     {
@@ -9,7 +9,7 @@
       "problem": "Nepali users need simple AI and productivity tutorials in Nepali",
       "audience": "Nepali internet users",
       "monetization": "AdSense, affiliate, lead generation",
-      "research_signal": 30,
+      "research_signal": 20,
       "build_effort": "small MVP",
       "suggested_stack": "Existing LaxmanNepal web stack; no paid API required for MVP",
       "mvp": [
