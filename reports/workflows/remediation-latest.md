@@ -2,22 +2,14 @@
 
 Human-review queue derived from failure evidence.
 
-Generated: 2026-12-30T17:38:51.720921+00:00
+Generated: 2026-12-31T17:51:17.275931+00:00
 Status: **warning**
 
-## 1. Remediation runbooks
-- Priority: **normal**
-- Stage: build
-- Status: needs-review
-- Evidence: https://github.com/LaxmanNepal/automation/actions/runs/52583299195
-- Root cause: **unverified**
-- Next action: Review run/job logs, confirm root cause, then create a targeted fix.
-
-## 2. Resolution ledger
+## 1. Resolution ledger
 - Priority: **normal**
 - Stage: ledger
 - Status: needs-review
-- Evidence: https://github.com/LaxmanNepal/automation/actions/runs/52390596104
+- Evidence: https://github.com/LaxmanNepal/automation/actions/runs/52591048596
 - Root cause: **unverified**
 - Next action: Review run/job logs, confirm root cause, then create a targeted fix.
 
