@@ -1,4 +1,4 @@
-# Laxman OS — Opportunity Shortlist (2026-12-30)
+# Laxman OS — Opportunity Shortlist (2026-12-31)
 
 | Score | Category | Opportunity | Evidence | Next action |
 |---:|---|---|---|---|
