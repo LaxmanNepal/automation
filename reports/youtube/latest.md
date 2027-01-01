@@ -1,4 +1,4 @@
-# Laxman OS — YouTube Opportunities (2026-12-31)
+# Laxman OS — YouTube Opportunities (2027-01-01)
 
 | Score | Channel | Topic | Intent | Format | Freshness |
 |---:|---|---|---|---|---|
