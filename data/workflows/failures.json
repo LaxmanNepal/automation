@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generated_at": "2027-01-01T17:58:06.212011+00:00",
+  "generated_at": "2027-01-02T16:48:07.940961+00:00",
   "status": "warning",
   "failures": [
     {
@@ -11,14 +11,14 @@
       "conclusion": "failure",
       "occurrences": 1,
       "run_ids": [
-        52814380588
+        53020631793
       ],
-      "latest_run_url": "https://github.com/LaxmanNepal/automation/actions/runs/52814380588",
+      "latest_run_url": "https://github.com/LaxmanNepal/automation/actions/runs/53020631793",
       "evidence": [
         {
-          "run_id": 52814380588,
-          "updated_at": "2026-12-30T18:35:24Z",
-          "url": "https://github.com/LaxmanNepal/automation/actions/runs/52814380588",
+          "run_id": 53020631793,
+          "updated_at": "2026-12-31T18:53:56Z",
+          "url": "https://github.com/LaxmanNepal/automation/actions/runs/53020631793",
           "stage": "ledger",
           "conclusion": "failure"
         }
