@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:26:43.667769+00:00",
+  "generated_at": "2027-01-02T14:08:07.851152+00:00",
   "count": 4,
   "opportunities": [
     {
@@ -16,11 +16,11 @@
           "ok": true,
           "result_count": 10,
           "titles": [
-            "New version of our keyboard released with Nepali voice typing and AI tools that work without the internet. - TechPana",
             "Nepal AI Jobs: 3 Traits Employers Will Seek - shattered.io",
-            "Ronda Zelezny-Green on how Nepal’s teachers are using AI ‘almost blindly’ - The Kathmandu Post",
-            "Nepal disaster: Fake and AI images flood social media as deaths mount - Truth or Fake - France 24",
-            "As AI-generated covers spread, Nepali musicians fight to reclaim their voices - Asia News Network"
+            "New version of our keyboard released with Nepali voice typing and AI tools that work without the internet. - TechPana",
+            "Music Royalty Collection Society Nepal Takes Action Against AI Music Piracy - Ratopati",
+            "Modernising Nepal’s Justice Through AI - The Rising Nepal",
+            "Nepali company launches AI tool suitable for the global market, set to automate office tasks - TechPana"
           ]
         },
         {
@@ -29,9 +29,9 @@
           "result_count": 10,
           "titles": [
             "Nepal AI Jobs: 3 Traits Employers Will Seek - shattered.io",
+            "Music Royalty Collection Society Nepal Takes Action Against AI Music Piracy - Ratopati",
             "New version of our keyboard released with Nepali voice typing and AI tools that work without the internet. - TechPana",
             "As AI takes over Nepal’s signboards, local artists fear for their future - The Kathmandu Post",
-            "Can Nepal afford to delay AI education? - Nepalnews.com",
             "Modernising Nepal’s Justice Through AI - The Rising Nepal"
           ]
         },
@@ -43,8 +43,8 @@
             "Suspension inspires Sagorika to excel in final - New Age BD",
             "Microsoft is bringing a new update to Excel, now it will be easy to insert images into cells - TechPana",
             "ChatGPT can now be used in Google Sheets and Excel; here are the new features - TechPana",
-            "Suspension inspires Sagorika to excel in final - New Age BD",
-            "Chirag Goyal appointed director of Excel Development Bank - The Himalayan Times"
+            "Chirag Goyal appointed director of Excel Development Bank - The Himalayan Times",
+            "Home Menu in MS Excel | Complete Home Tab Explained | MS Excel Full Details in Nepali - YouTube"
           ]
         }
       ],
@@ -57,7 +57,7 @@
       "asset": "Free creator utility or workflow template",
       "monetization": "AdSense, affiliate, digital products",
       "queries": "[\"YouTube creator tools\", \"YouTube automation tools\", \"free creator tools\"]",
-      "freshness_signal": 30,
+      "freshness_signal": 20,
       "signals": [
         {
           "query": "YouTube creator tools",
@@ -73,23 +73,17 @@
         },
         {
           "query": "YouTube automation tools",
-          "ok": true,
-          "result_count": 10,
-          "titles": [
-            "Dentsu is automating YouTube campaign set-up to lay the groundwork for agentic buying - Digiday",
-            "YouTube Automation with AI - Metricool",
-            "The Secret to $50K/Month with Faceless YouTube AI Driven Channels - Fello AI",
-            "YouTube is cutting fully AI-generated tracks out of its subscription payouts – and launching a tool to detect AI clones of artists’ singing voices - Music Business Worldwide",
-            "The AI Plug One of the Biggest AI YouTube Channels, Begins Covering AI Projects - Yahoo Finance"
-          ]
+          "ok": false,
+          "result_count": 0,
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "query": "free creator tools",
           "ok": true,
           "result_count": 10,
           "titles": [
+            "Best Free AI Image Generator 2027: 10 Tools Tested - Fello AI",
             "Microsoft paywalls Notepad's seven AI tools and Paint's Image Creator — plans start at $9.99 per month while Generative Erase stays free - Tom's Hardware",
-            "Best Free AI Image Generator and Editor in 2026 (10 Tested) - Fello AI",
             "Best AI Image to Video Generator in 2026: 8 Tools Compared - Memeburn",
             "Content Creation Tools: 20+ Free and Paid Picks (2026) - Shopify",
             "Apple Creator Studio Adds New Creation Tools and Intelligence Features - TidBITS"
@@ -112,11 +106,11 @@
           "ok": true,
           "result_count": 10,
           "titles": [
-            "10 Collaboration Tools for Small Business Teams - U.S. Chamber of Commerce",
             "Top 32 Small Business Tools To Try Today - Salesforce",
             "Meta Expands Muse To Small Businesses — AI Agent Can Connect With Payments, Commerce And Productivity Tools - Yahoo Finance",
             "Google announces new Gemini AI productivity tools for business owners - Deccan Herald",
-            "Future of AI for Small Businesses - Microsoft"
+            "Future of AI for Small Businesses - Microsoft",
+            "How AI in Small Businesses Helps Leaders Compete and Grow - ADP"
           ]
         },
         {
@@ -125,10 +119,10 @@
           "result_count": 10,
           "titles": [
             "Freelancing and AI: How to leverage tools without compromising ethics — or creativity - Association of Health Care Journalists",
-            "Rough Cuts on a Freelancer’s Clock - Understanding Adobe Premiere’s AI tools by PVC News Staff, for Adobe - - ProVideo Coalition",
             "7 tools and tips for getting — and staying — organized as a freelancer - Association of Health Care Journalists",
+            "New York Times Issues Stern Warning to Its Freelance Writers About AI Use - Futurism",
             "11 best AI tools for freelancers to work smarter in 2026 - Hostinger",
-            "New York Times Issues Stern Warning to Its Freelance Writers About AI Use - Futurism"
+            "AI tools raise risk for freelancers - The Express Tribune"
           ]
         },
         {
@@ -153,30 +147,24 @@
       "asset": "Free alternatives comparison hub",
       "monetization": "Affiliate, AdSense, sponsorships",
       "queries": "[\"free alternatives to software\", \"best free software alternatives\", \"software comparison\"]",
-      "freshness_signal": 30,
+      "freshness_signal": 20,
       "signals": [
         {
           "query": "free alternatives to software",
-          "ok": true,
-          "result_count": 10,
-          "titles": [
-            "Where Microsoft Office still runs circles around free alternatives - PCWorld",
-            "I replaced my paid software with open-source apps, and only 2 were worth keeping - How-To Geek",
-            "Microsoft To Do is shutting down in 2027. I tried 3 free replacements and stuck with one - Windows Central",
-            "The best free tax software of 2027 - CNBC",
-            "Penpot for Windows: Free Figma Alternative Has an Unofficial Desktop App - Windows Forum"
-          ]
+          "ok": false,
+          "result_count": 0,
+          "error": "HTTP Error 429: Too Many Requests"
         },
         {
           "query": "best free software alternatives",
           "ok": true,
           "result_count": 10,
           "titles": [
-            "The Best Free Software: 66 Outstanding Picks Curated by Our Editors - PCMag",
-            "These 5 legendary free, open-source apps are better than their expensive paid alternatives - How-To Geek",
             "Best free photo editing software: get Photoshop-like results without the cost - Amateur Photographer",
-            "The best free tax software of 2027 - CNBC",
-            "Best free indoor cycling apps: 6 free alternatives to Zwift - BikeRadar"
+            "These 5 legendary free, open-source apps are better than their expensive paid alternatives - How-To Geek",
+            "RIP Microsoft Publisher: As a Pro Designer, Here Are the 8 Alternatives I Actually Recommend - PCMag",
+            "Best free indoor cycling apps: 6 free alternatives to Zwift - BikeRadar",
+            "Here is the best photo editing software to use in 2027 - Amateur Photographer"
           ]
         },
         {
@@ -184,11 +172,11 @@
           "ok": true,
           "result_count": 10,
           "titles": [
+            "The best tax software of 2027 - CNBC",
             "Mower Matcher launches robotic lawn mower comparison software - Lawn & Landscape",
             "The Changing Competitive Landscape of Supply Chain Software: A Year in Review - Logistics Viewpoints",
-            "Top 7 Mac Patch Management Software - AIMultiple",
-            "Spinal Cord MRI Software Struggles to Segment Compressed Cords - Bioengineer.org",
-            "TurboTax Deluxe vs. Premier (Updated for 2026) - SmartAsset.com"
+            "JumpCloud vs Okta: IAM Software Comparison - TechRepublic",
+            "TurboTax Deluxe vs. Premier (Updated for 2026) - SmartAsset"
           ]
         }
       ],
